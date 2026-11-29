@@ -1225,7 +1225,7 @@ a:hover .ph img,.ph:hover img{transform:scale(1.04)}
 :where(.pg-art) .ah-av{width:44px;height:44px;border-radius:50%;background:var(--sand);border:1px solid var(--line)}
 :where(.pg-art) .ah-pano{aspect-ratio:21/9}
 :where(.pg-art) .ab-sec{padding-top:clamp(56px,6cqi,96px)}
-:where(.pg-art) .ab{display:grid;grid-template-columns:120px minmax(0,680px) 120px;justify-content:center;gap:clamp(20px,3cqi,48px)}
+:where(.pg-art) .ab{display:grid;justify-content:center}
 :where(.pg-art) .ab-share{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;align-items:center;gap:10px}
 :where(.pg-art) .ab-share small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--soft);margin-bottom:4px}
 :where(.pg-art) .ab-share a{width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:14px;transition:background .3s,color .3s,transform .4s var(--ease)}
@@ -1261,7 +1261,6 @@ a:hover .ph img,.ph:hover img{transform:scale(1.04)}
 :where(.pg-art) .au-share{align-items:flex-start}
 :where(.pg-art) .au-share .ab-share{margin-top:8px}
 @container site (max-width:1000px){
-  :where(.pg-art) .ab{grid-template-columns:minmax(0,680px)}
   :where(.pg-art) .ab>.ab-share{display:none}
   :where(.pg-art) .ab-fig.wide{width:100%;margin-left:0}
   :where(.pg-art) .au{grid-template-columns:96px minmax(0,1fr)}
