@@ -58,7 +58,7 @@ export function organizationLd(s: Settings) {
     name: s.siteName,
     url: siteUrl,
     description: s.seoDescription,
-    logo: s.logo?.src ? abs(s.logo.src) : undefined,
+    logo: abs(s.logo?.src || '/brand/logo-full.png'),
     image: s.ogImage?.src ? abs(s.ogImage.src) : undefined,
     email: s.email || undefined,
     telephone: s.phone || undefined,

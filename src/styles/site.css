@@ -1764,3 +1764,9 @@ button[disabled]{opacity:.6;cursor:progress}
 [data-more]{display:contents}
 [data-more][hidden]{display:none}
 .cti-list .cti-row{display:flex;align-items:center;gap:14px;min-height:74px;border-bottom:1px solid var(--line)}
+
+/* Brand logo (mask, so it follows the text colour) */
+.logo-m{display:block;background:currentColor;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+.logo-mark{--logo:url(/brand/logo-mark.png);height:30px;aspect-ratio:1230/604}
+.logo-full{--logo:url(/brand/logo-full.png);height:88px;aspect-ratio:1234/694}
+.foot .mark{color:var(--ink)}

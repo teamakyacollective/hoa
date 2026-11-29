@@ -13,7 +13,7 @@ export function Footer({ settings, services, legal }: Props) {
       <div className="foot-grid">
         <div>
           <span className="mark">
-            <Mark settings={settings} />
+            <Mark settings={settings} variant="full" />
           </span>
           <p className="say">{settings.footerBlurb}</p>
         </div>
