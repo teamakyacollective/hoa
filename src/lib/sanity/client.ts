@@ -6,7 +6,8 @@ export const client = sanityConfigured
       projectId: sanityProjectId,
       dataset: sanityDataset,
       apiVersion: sanityApiVersion,
-      useCdn: true,
+      // Next.js caches the results; reading fresh data avoids caching a stale copy right after a publish.
+      useCdn: false,
       token: process.env.SANITY_API_READ_TOKEN || undefined,
       perspective: 'published',
     })
