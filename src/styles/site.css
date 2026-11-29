@@ -1842,3 +1842,16 @@ button[disabled]{opacity:.6;cursor:progress}
   .fx .nl-f input{min-height:48px}
   .fx-up{margin-left:0}
 }
+
+/* ---------- Text breathing room (fixes overlapping/clipped serif headings) ---------- */
+/* Cormorant is drawn ~17% larger by font-size-adjust, so line boxes need to be taller than the raw size suggests. */
+.site h1,.site h2{line-height:1.12!important;padding-bottom:.06em}
+.site h3{line-height:1.18!important}
+.site h1 em,.site h2 em{padding-right:.04em}
+.site blockquote{line-height:1.32!important}
+.hv h1 .l2{margin-top:0}
+/* Numbers: keep them on one line and inside their column */
+:where(:not(.pg-home)) .g-cell b,:where(:not(.pg-home)) .mn,:where(:not(.pg-home)) .g4 b,:where(.pg-cs,.pg-exp) .rsg b,:where(.pg-cs) .ex-s b{line-height:1.05!important;white-space:nowrap;font-size:clamp(40px,4.2cqi,68px)}
+:where(:not(.pg-home)) .glance .g-cell{min-width:0;gap:14px}
+.wy-n,.ten-list .n,.rise .st .n{line-height:1.05!important}
+.hv h1 .mk{padding:.12em .08em .22em 0;margin:-.12em -.08em -.22em 0}
