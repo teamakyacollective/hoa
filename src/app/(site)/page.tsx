@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { articleHref, articleMeta, catLabel, LogoTile, projectHref } from '@/components/cards'
+import { Marquee } from '@/components/home/Marquee'
 import { HeroSlider } from '@/components/home/HeroSlider'
 import { Voices } from '@/components/home/Voices'
 import { Arrow, Icon } from '@/components/Icon'
@@ -44,31 +45,27 @@ export default async function HomePage() {
             <p>{p.logos.heading}</p>
           </div>
           <div className="wrap">
-            <div className="lgrid">
+            <div className="lgrid fade">
               {logos.map((l, i) => (
-                <LogoTile key={i} l={l} i={i} />
+                <span key={i} className="lg-in" style={{ ['--i' as string]: i }}>
+                  <LogoTile l={l} i={i} />
+                </span>
               ))}
             </div>
           </div>
         </section>
       )}
 
-      <div className="marq" aria-label="Everything we do">
-        <div className="marq-row">
-          {[0, 1].map((k) => (
-            <span key={k} aria-hidden={k === 1 ? true : undefined}>
-              {p.marquee.items.map((m, i) => (
-                <span key={i} style={{ display: 'contents' }}>
-                  {i % 2 ? <em>{m.label}</em> : m.label}{' '}
-                  <i>
-                    <Pic img={m.image} sizes="80px" decorative />
-                  </i>{' '}
-                </span>
-              ))}
-            </span>
-          ))}
-        </div>
-      </div>
+      <Marquee label="Everything we do">
+        {p.marquee.items.map((m, i) => (
+          <span key={i} style={{ display: 'contents' }}>
+            {i % 2 ? <em>{m.label}</em> : m.label}{' '}
+            <i>
+              <Pic img={m.image} sizes="80px" decorative />
+            </i>{' '}
+          </span>
+        ))}
+      </Marquee>
 
       <section className="state wrap" aria-label={p.statement.eyebrow}>
         <Pill>{p.statement.eyebrow}</Pill>

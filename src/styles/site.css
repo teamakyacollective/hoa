@@ -1783,3 +1783,20 @@ button[disabled]{opacity:.6;cursor:progress}
 @container site (max-width:720px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid .lt{height:72px}.lt img{max-height:48px}}
 /* Logo tiles: no card, logos sit straight on the page background */
 .lgrid .lt,.lg-c:has(img){background:none;border:0;box-shadow:none}
+
+/* Home logos: hairlines either side of the label, logos rise in one after another */
+.logos-head{gap:18px}
+.logos-head::before,.logos-head::after{content:'';width:clamp(32px,5cqi,72px);height:1px;background:var(--line)}
+.lgrid{row-gap:clamp(8px,1.4cqi,20px)}
+.lgrid.fade.pre{opacity:1;transform:none}
+.lg-in{display:block;transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+.lgrid.pre .lg-in{opacity:0;transform:translateY(18px)}
+.lg-in>.lt{width:100%}
+
+/* Home services strip: no band or borders, soft edges, moves with scroll (Marquee.tsx) */
+.marq{border-block:0;background:none;padding-block:clamp(10px,1.6cqi,24px);-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marq-row{animation:none;will-change:transform}
+.marq-row>span{font-size:clamp(30px,3.6cqi,56px)}
+.marq-row i{transition:transform .6s var(--ease)}
+.marq-row i:hover{transform:scale(1.12)}
+@media (prefers-reduced-motion:reduce){.lg-in{transition:none}.lgrid.pre .lg-in{opacity:1;transform:none}}
