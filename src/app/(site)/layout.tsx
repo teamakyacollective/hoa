@@ -2,6 +2,7 @@ import { Footer } from '@/components/Footer'
 import { Mark } from '@/components/Mark'
 import { SiteShell } from '@/components/SiteShell'
 import { getLegalSlugs, getServices, getSettings } from '@/lib/content'
+import { hiddenCss } from '@/lib/live'
 import { JsonLd, organizationLd, pageMeta, websiteLd } from '@/lib/seo'
 
 export async function generateMetadata() {
@@ -16,8 +17,10 @@ export async function generateMetadata() {
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   const [settings, services, legal] = await Promise.all([getSettings(), getServices(), getLegalSlugs()])
   const nav = services.map((s) => ({ slug: s.slug, number: s.number, title: s.title }))
+  const hide = hiddenCss(settings)
   return (
     <>
+      {hide && <style>{hide}</style>}
       <SiteShell
         mark={<Mark settings={settings} />}
         services={nav}

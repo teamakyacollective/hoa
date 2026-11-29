@@ -13,6 +13,23 @@ const RICH_HELP = 'Wrap words in *stars* for the italic accent. A new line start
 /* ---------------- singletons (one document each) ---------------- */
 
 const hints: Hints = {
+  'settings.hidePages': defineField({
+    name: 'hidePages',
+    title: 'Hide pages',
+    description:
+      'Turn a switch on and publish to take that page off the website: it disappears from the menu, footer, buttons and Google, and its address shows "page not found". Turn it off and publish to bring the page back. The Home page is always live.',
+    type: 'object',
+    options: { collapsible: true, collapsed: false },
+    fields: [
+      defineField({ name: 'about', title: 'Hide About', type: 'boolean', initialValue: false }),
+      defineField({ name: 'whatWeDo', title: 'Hide What we do (and all 9 service pages)', type: 'boolean', initialValue: false }),
+      defineField({ name: 'property', title: 'Hide Property Management', type: 'boolean', initialValue: false }),
+      defineField({ name: 'experiences', title: 'Hide Experiences', type: 'boolean', initialValue: false }),
+      defineField({ name: 'work', title: 'Hide Work (and case studies)', type: 'boolean', initialValue: false }),
+      defineField({ name: 'journal', title: 'Hide Journal (and articles)', type: 'boolean', initialValue: false }),
+      defineField({ name: 'contact', title: 'Hide Contact', type: 'boolean', initialValue: false }),
+    ],
+  }),
   'settings.logo': imageField('logo', 'Logo (leave empty to use the text wordmark)'),
   'about.stats': defineField({
     name: 'stats',

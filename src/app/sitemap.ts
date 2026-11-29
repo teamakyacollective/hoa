@@ -1,11 +1,13 @@
 import type { MetadataRoute } from 'next'
-import { getArticles, getLegalSlugs, getProjects, getServices } from '@/lib/content'
+import { getArticles, getLegalSlugs, getProjects, getServices, getSettings } from '@/lib/content'
+import { hiddenPaths } from '@/lib/live'
 import { abs } from '@/lib/seo'
 
 export const revalidate = 3600
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [services, projects, articles, legal] = await Promise.all([getServices(), getProjects(), getArticles(), getLegalSlugs()])
+  const [services, projects, articles, legal, settings] = await Promise.all([getServices(), getProjects(), getArticles(), getLegalSlugs(), getSettings()])
+  const hidden = hiddenPaths(settings)
   const now = new Date()
   const page = (path: string, priority: number, freq: MetadataRoute.Sitemap[number]['changeFrequency'] = 'monthly', lastModified: Date | string = now) => ({
     url: abs(path),
@@ -13,7 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: freq,
     priority,
   })
-  return [
+  const all = [
     page('/', 1, 'weekly'),
     page('/what-we-do', 0.9),
     ...services.map((s) => page(`/what-we-do/${s.slug}`, 0.8)),
@@ -27,4 +29,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page('/contact', 0.7),
     ...legal.map((l) => page(`/${l.slug}`, 0.2, 'yearly')),
   ]
+  return all.filter((e) => !hidden.some((h) => e.url === abs(h) || e.url.startsWith(abs(h) + '/')))
 }

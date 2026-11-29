@@ -39,7 +39,7 @@ export function Footer({ settings, services, legal }: Props) {
         </div>
 
         <div className="fx-links">
-          <nav aria-label="Consulting services" className="fx-col fx-svc">
+          <nav aria-label="Consulting services" className="fx-col fx-svc" data-live="/what-we-do">
             <h4>Consulting</h4>
             <ul>
               {services.map((s) => (

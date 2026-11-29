@@ -123,7 +123,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="sec wrap" aria-label="Consulting services">
+      <section className="sec wrap" data-live="/what-we-do" aria-label="Consulting services">
         <div className="sec-head">
           <Pill>{p.services.eyebrow}</Pill>
           <h2>{rich(p.services.heading)}</h2>
@@ -160,7 +160,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="sec wrap" aria-label={p.experiences.eyebrow}>
+      <section className="sec wrap" data-live="/what-we-do" aria-label={p.experiences.eyebrow}>
         <div className="xp-band">
           <div className="xp-txt">
             <Pill>{p.experiences.eyebrow}</Pill>
@@ -200,7 +200,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="sec wrap" aria-label="Property operations and management">
+      <section className="sec wrap" data-live="/property-management" aria-label="Property operations and management">
         <div className="prop">
           <div className="prop-vis fade">
             <div className="ph">
@@ -239,7 +239,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="sec wrap cyc" aria-label="What we handle for property owners">
+      <section className="sec wrap cyc" data-live="/property-management" aria-label="What we handle for property owners">
         <div className="cyc-head">
           <div>
             <Pill>{p.cycle.eyebrow}</Pill>
@@ -276,7 +276,7 @@ export default async function HomePage() {
       </section>
 
       {work.length > 0 && (
-        <section className="sec wrap work" aria-label="Our work">
+        <section className="sec wrap work" data-live="/work" aria-label="Our work">
           <div className="j-head">
             <div>
               <Pill>{p.work.eyebrow}</Pill>
@@ -332,7 +332,7 @@ export default async function HomePage() {
       <Voices eyebrow={p.voice.eyebrow} stamp={p.voice.stamp} items={testimonials.slice(0, 5)} />
 
       {posts.length > 0 && (
-        <section className="sec wrap" aria-label="Journal">
+        <section className="sec wrap" data-live="/journal" aria-label="Journal">
           <div className="j-head">
             <div>
               <Pill>{p.journal.eyebrow}</Pill>

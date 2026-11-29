@@ -10,6 +10,16 @@
 import { photo } from '@/lib/img'
 
 export const settings = {
+  /** Pages switched off while the site launches gradually. A hidden page disappears from menus, footer, links and Google until switched back. */
+  hidePages: {
+    about: false,
+    whatWeDo: false,
+    property: false,
+    experiences: false,
+    work: false,
+    journal: false,
+    contact: false,
+  },
   siteName: 'House of Aikyaa',
   seoTitle: 'House of Aikyaa · Hospitality, experiences and property management',
   seoDescription:

@@ -120,7 +120,7 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
               {mark}
             </Link>
             <nav className="nav" aria-label="Main">
-              <button type="button" data-toggle="mega" aria-expanded={mega} aria-controls="mega" onClick={() => setMega((v) => !v)}>
+              <button type="button" data-live="/what-we-do" data-toggle="mega" aria-expanded={mega} aria-controls="mega" onClick={() => setMega((v) => !v)}>
                 What we do <Chevron />
               </button>
               <Link href="/experiences" aria-current={current('/experiences')}>
@@ -144,7 +144,7 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
             </button>
           </div>
         </div>
-        <div className="mega" id="mega" role="region" aria-label="What we do">
+        <div className="mega" data-live="/what-we-do" id="mega" role="region" aria-label="What we do">
           <div>
             <p className="pill" style={{ marginBottom: 14 }}>
               <i></i>
@@ -179,7 +179,7 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
             </button>
           </div>
           <nav aria-label="Mobile">
-            <details>
+            <details data-live="/what-we-do">
               <summary>What we do</summary>
               <ol>
                 {services.map((s) => (
