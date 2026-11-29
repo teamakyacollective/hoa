@@ -1776,3 +1776,8 @@ button[disabled]{opacity:.6;cursor:progress}
 
 /* Footer: the large faded hoa logo */
 .word-logo{margin:48px auto 0;width:min(100%,62cqi);aspect-ratio:1230/604;background:linear-gradient(180deg,#E9E1D5 20%,var(--bg));-webkit-mask:url(/brand/logo-mark.png) center/contain no-repeat;mask:url(/brand/logo-mark.png) center/contain no-repeat;user-select:none}
+
+/* Client logos: calm greyscale, full colour on hover */
+.lt img,.lg-c img{max-width:72%;max-height:clamp(40px,4.6cqi,66px);width:auto;height:auto;object-fit:contain;filter:grayscale(1);opacity:.62;mix-blend-mode:multiply;transition:filter .4s,opacity .4s}
+.lt:hover img,.lg-c:hover img{filter:none;opacity:1}
+@container site (max-width:720px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid .lt{height:72px}.lt img{max-height:48px}}

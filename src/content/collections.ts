@@ -46,6 +46,20 @@ export const propertyService = {
 
 const L = (n: number) => String(n).padStart(2, '0')
 
+/** Client logos shown until logos are added in the Studio (Client logos). */
+export const clientLogos: ClientLogo[] = [
+  { name: "Royal Challengers Bar & Cafe", logo: { src: '/clients/royal-challengers-bar-cafe.png', alt: "Royal Challengers Bar & Cafe logo", width: 640, height: 321 }, url: '' },
+  { name: "DNA Networks", logo: { src: '/clients/dna-networks.png', alt: "DNA Networks logo", width: 640, height: 640 }, url: '' },
+  { name: "Bramble Kitchen & Bar", logo: { src: '/clients/bramble.png', alt: "Bramble Kitchen & Bar logo", width: 640, height: 251 }, url: '' },
+  { name: "Escape Room Bengaluru", logo: { src: '/clients/escape-room-bengaluru.png', alt: "Escape Room Bengaluru logo", width: 640, height: 317 }, url: '' },
+  { name: "Bohemians", logo: { src: '/clients/bohemians.png', alt: "Bohemians logo", width: 640, height: 129 }, url: '' },
+  { name: "Unboxing BLR", logo: { src: '/clients/unboxing-blr.png', alt: "Unboxing BLR logo", width: 640, height: 129 }, url: '' },
+  { name: "Nomad House Pondicherry", logo: { src: '/clients/nomad-house.png', alt: "Nomad House Pondicherry logo", width: 640, height: 629 }, url: '' },
+  { name: "Desi Fresh", logo: { src: '/clients/desi-fresh.png', alt: "Desi Fresh logo", width: 640, height: 615 }, url: '' },
+  { name: "Somanavana", logo: { src: '/clients/somanavana.png', alt: "Somanavana logo", width: 640, height: 547 }, url: '' },
+  { name: "Namma Ashram", logo: { src: '/clients/namma-ashram.png', alt: "Namma Ashram logo", width: 640, height: 213 }, url: '' },
+]
+
 export const placeholderLogos = (count: number): ClientLogo[] =>
   Array.from({ length: count }, (_, i) => ({ name: `Logo ${L(i + 1)}`, logo: null, url: '', placeholder: true }))
 

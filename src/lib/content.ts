@@ -4,7 +4,7 @@ import { pageDefaults, type PageKey } from '@/content/pages'
 import {
   placeholderArticles,
   placeholderEvents,
-  placeholderLogos,
+  clientLogos,
   placeholderProjects,
   placeholderProperties,
   placeholderTeam,
@@ -192,7 +192,8 @@ export const getTestimonials = cache(async (): Promise<Testimonial[]> => {
 
 export const getLogos = cache(async (): Promise<ClientLogo[]> => {
   const docs = await sanityFetch<unknown[]>(`*[_type == "clientLogo"] | order(order asc, _createdAt asc)`)
-  return real(normalize<ClientLogo[]>(docs || []), placeholderLogos(20))
+  const list = normalize<ClientLogo[]>(docs || [])
+  return list.length ? list : clientLogos
 })
 
 export const getTeam = cache(async (): Promise<TeamMember[]> => {

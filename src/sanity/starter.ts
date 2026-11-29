@@ -3,7 +3,7 @@
  * study and article). Used by the "Load starter content" tool in the Studio and by `npm run seed`.
  */
 import { pageDefaults } from '../content/pages'
-import { sampleArticle, sampleProject, services } from '../content/collections'
+import { clientLogos, sampleArticle, sampleProject, services } from '../content/collections'
 
 export type StarterDoc = { _id: string; _type: string; [k: string]: unknown }
 type Uploader = (src: string) => Promise<string>
@@ -72,7 +72,7 @@ function sources() {
 export async function buildStarterDocs(upload: Uploader, onProgress: (msg: string) => void = () => {}): Promise<StarterDoc[]> {
   const src = sources()
   const all = new Set<string>()
-  collectImages([pageDefaults, services, src.project.project, src.article.article], all)
+  collectImages([pageDefaults, services, src.project.project, src.article.article, clientLogos], all)
 
   const assets = new Map<string, string>()
   let i = 0
@@ -110,6 +110,11 @@ export async function buildStarterDocs(upload: Uploader, onProgress: (msg: strin
     ...(convert(src.article.article, assets) as object),
     slug: slug(src.article.aSlug),
     isSample: true,
+  })
+  clientLogos.forEach((l, i) => {
+    const { placeholder: _p, url, ...rest } = l
+    void _p
+    docs.push({ _id: `clientLogo-${i + 1}`, _type: 'clientLogo', ...(convert(rest, assets) as object), ...(url ? { url } : {}), order: i + 1 })
   })
   return docs
 }
