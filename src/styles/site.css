@@ -1967,22 +1967,25 @@ button[disabled]{opacity:.6;cursor:progress}
 @container site (max-width:350px){.fx-go{white-space:normal}}
 
 /* ---------- Readable text on photos (every photo card, every screen) ---------- */
-/* A deeper, smoother shade behind the words, a light overall tint, and a soft shadow on the text itself. */
-:root{--scrim:linear-gradient(0deg,rgba(18,13,9,.88) 0%,rgba(18,13,9,.7) 28%,rgba(18,13,9,.38) 55%,rgba(18,13,9,.12) 80%,rgba(18,13,9,.08) 100%)}
-.site .b-core::before,.site .w-card::before,.site .ten-ph::before,.site .xg-c::before,.site .cr::after,.site .pk-ph::after,.site .au2-c::after,.site .mega .side::before{background:var(--scrim)}
-.site .way::before{background:linear-gradient(180deg,rgba(18,13,9,.4) 0%,rgba(18,13,9,.1) 25%,rgba(18,13,9,.2) 45%,rgba(18,13,9,.88) 100%)}
-.site .ft::after{background:linear-gradient(90deg,rgba(18,13,9,.78),rgba(18,13,9,.25) 75%),linear-gradient(0deg,rgba(18,13,9,.6),rgba(18,13,9,0) 60%)}
-.site .nxp::after{background:linear-gradient(90deg,rgba(18,13,9,.8),rgba(18,13,9,.2) 75%)}
-.site .cta-card::before{background:linear-gradient(180deg,rgba(18,13,9,.5),rgba(18,13,9,.72))}
-.site .hv-shade{background:linear-gradient(180deg,rgba(15,11,8,.45) 0%,rgba(15,11,8,0) 20%),linear-gradient(0deg,rgba(15,11,8,.85) 0%,rgba(15,11,8,.45) 40%,rgba(15,11,8,0) 66%)}
+/* The photo stays bright; a soft dark glow sits only behind the words (bottom-left, where the text is),
+   plus a gentle shadow on the letters themselves. */
+:root{
+  --glow:radial-gradient(ellipse 95% 62% at 18% 100%,rgba(15,11,8,.82) 0%,rgba(15,11,8,.55) 40%,rgba(15,11,8,.18) 72%,rgba(15,11,8,0) 100%);
+  --glow-tall:radial-gradient(ellipse 100% 80% at 18% 100%,rgba(15,11,8,.8) 0%,rgba(15,11,8,.52) 42%,rgba(15,11,8,.15) 74%,rgba(15,11,8,0) 100%);
+}
+.site .w-card::before,.site .ten-ph::before,.site .xg-c::before,.site .cr::after,.site .pk-ph::after,.site .au2-c::after,.site .mega .side::before{background:var(--glow)}
+.site .b-core::before,.site .way::before{background:var(--glow-tall)}
+.site .ft::after{background:radial-gradient(ellipse 70% 85% at 12% 85%,rgba(15,11,8,.8) 0%,rgba(15,11,8,.5) 45%,rgba(15,11,8,0) 100%)}
+.site .nxp::after{background:radial-gradient(ellipse 70% 100% at 10% 60%,rgba(15,11,8,.8) 0%,rgba(15,11,8,.45) 50%,rgba(15,11,8,0) 100%)}
+.site .cta-card::before{background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(15,11,8,.62) 0%,rgba(15,11,8,.35) 55%,rgba(15,11,8,.15) 100%)}
 @container site (max-width:720px){
-  .site .ft::after{background:linear-gradient(0deg,rgba(18,13,9,.9) 0%,rgba(18,13,9,.62) 50%,rgba(18,13,9,.25) 100%)}
+  .site .ft::after{background:radial-gradient(ellipse 130% 75% at 30% 75%,rgba(15,11,8,.82) 0%,rgba(15,11,8,.5) 50%,rgba(15,11,8,.1) 100%)}
+  .site .cta-card::before{background:radial-gradient(ellipse 110% 75% at 50% 50%,rgba(15,11,8,.65) 0%,rgba(15,11,8,.35) 60%,rgba(15,11,8,.2) 100%)}
 }
 /* soft shadow so letters separate from busy backgrounds */
-.site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(h1,h2,h3,b,strong){text-shadow:0 1px 2px rgba(0,0,0,.35),0 2px 22px rgba(0,0,0,.4)}
-.site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(p,small){text-shadow:0 1px 2px rgba(0,0,0,.5),0 0 14px rgba(0,0,0,.35)}
-/* don't shadow text inside white pills/chips/buttons */
+.site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(h1,h2,h3,b,strong){text-shadow:0 1px 2px rgba(0,0,0,.4),0 2px 24px rgba(0,0,0,.5)}
+.site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(p,small){text-shadow:0 1px 2px rgba(0,0,0,.55),0 0 16px rgba(0,0,0,.45)}
+/* no shadow on text inside white pills, chips and buttons */
 .site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(.chip,.star,.pill,.cr-n,.btn,.wk-tag,.tag) *,
 .site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(.chip,.star,.pill,.cr-n,.btn,.wk-tag,.tag){text-shadow:none}
-/* body text on photos a touch brighter */
-.site .b-core p,.site .cr-t small,.site .xg-t small{opacity:1;color:rgba(255,255,255,.92)}
+.site .b-core p,.site .cr-t small,.site .xg-t small{opacity:1;color:rgba(255,255,255,.94)}
