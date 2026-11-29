@@ -105,10 +105,12 @@ export const getServices = cache(async (): Promise<Service[]> => {
     `*[_type == "service" && defined(slug.current)] | order(number asc) { ..., "slug": slug.current, "related": related[]->slug.current }`,
   )
   if (!docs || !docs.length) return defaultServices
-  return (normalize<Record<string, unknown>[]>(docs)).map((d) => {
-    const def = defaultServices.find((s) => s.slug === d.slug)
-    return merge(def || ({} as Service), d) as Service
-  })
+  return (normalize<Record<string, unknown>[]>(docs))
+    .filter((d) => d.hidden !== true)
+    .map((d) => {
+      const def = defaultServices.find((s) => s.slug === d.slug)
+      return merge(def || ({} as Service), d) as Service
+    })
 })
 
 export async function getService(slug: string) {
@@ -121,9 +123,10 @@ const PROJECT_FIELDS = `..., "slug": slug.current, "services": services[]->slug.
 
 export const getProjects = cache(async (): Promise<Project[]> => {
   const docs = await sanityFetch<unknown[]>(`*[_type == "project" && defined(slug.current)] | order(featured desc, publishedAt desc) { ${PROJECT_FIELDS} }`)
-  const list = (normalize<Project[]>(docs || [])).map((p) => merge(blankProject(p), p))
+  const all = normalize<(Project & { hidden?: boolean })[]>(docs || [])
+  const list = all.filter((p) => p.hidden !== true).map((p) => merge(blankProject(p), p))
   const realOnes = list.filter((p) => !p.isSample || showPlaceholders)
-  if (realOnes.length) return realOnes
+  if (realOnes.length || all.some((p) => p.hidden)) return realOnes
   return showPlaceholders ? [sampleProject, ...placeholderProjects.slice(1)] : []
 })
 
@@ -166,7 +169,9 @@ function wordsIn(body: unknown): number {
 
 export const getArticles = cache(async (): Promise<Article[]> => {
   const docs = await sanityFetch<unknown[]>(`*[_type == "article" && defined(slug.current)] | order(publishedAt desc) { ${ARTICLE_FIELDS} }`)
-  const list = (normalize<Article[]>(docs || []))
+  const all = normalize<(Article & { hidden?: boolean })[]>(docs || [])
+  const list = all
+    .filter((a) => a.hidden !== true)
     .map((a) =>
       merge(
         { ...sampleArticle, isSample: false, body: [], faq: [], tags: [], related: [], cta: null, author: null, excerpt: '', updatedAt: '', seo: { title: '', description: '', keywords: '' } } as Article,
@@ -175,7 +180,7 @@ export const getArticles = cache(async (): Promise<Article[]> => {
     )
     .map((a) => ({ ...a, readingTime: a.readingTime || Math.max(1, Math.round(wordsIn(a.body) / 220)), updatedAt: a.updatedAt || a.publishedAt }))
     .filter((a) => !a.isSample || showPlaceholders)
-  if (list.length) return list
+  if (list.length || all.some((a) => a.hidden)) return list
   return showPlaceholders ? [sampleArticle, ...placeholderArticles] : []
 })
 
@@ -213,11 +218,20 @@ export const getEvents = cache(async (): Promise<ExperienceEvent[]> => {
 })
 
 export const getLegalPage = cache(async (slug: string): Promise<LegalPage | null> => {
-  const doc = await sanityFetch<unknown>(`*[_type == "legalPage" && slug.current == $slug][0]{..., "slug": slug.current}`, { slug })
+  const doc = await sanityFetch<unknown>(`*[_type == "legalPage" && slug.current == $slug && hidden != true][0]{..., "slug": slug.current}`, { slug })
   return doc ? normalize<LegalPage>(doc) : null
 })
 
 export const getLegalSlugs = cache(async (): Promise<{ slug: string; title: string }[]> => {
-  const docs = await sanityFetch<{ slug: string; title: string }[]>(`*[_type == "legalPage" && defined(slug.current)]{ "slug": slug.current, title }`)
+  const docs = await sanityFetch<{ slug: string; title: string }[]>(`*[_type == "legalPage" && defined(slug.current) && hidden != true]{ "slug": slug.current, title }`)
   return docs || []
+})
+
+/** Web addresses of single pages (services, case studies, articles, legal pages) switched off with "Hide this page". */
+export const getHiddenItemPaths = cache(async (): Promise<string[]> => {
+  const docs = await sanityFetch<{ _type: string; slug: string }[]>(
+    `*[_type in ["service", "project", "article", "legalPage"] && hidden == true && defined(slug.current)]{ _type, "slug": slug.current }`,
+  )
+  const base: Record<string, string> = { service: '/what-we-do/', project: '/work/', article: '/journal/', legalPage: '/' }
+  return (docs || []).map((d) => base[d._type] + d.slug)
 })

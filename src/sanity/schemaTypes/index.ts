@@ -184,6 +184,7 @@ const service = defineType({
     { name: 'seo', title: 'SEO' },
   ],
   fields: [
+    defineField({ name: 'hidden', title: 'Hide this page', description: 'Turn on and publish to take this page off the website (menus, links and Google). Turn off to bring it back.', type: 'boolean', initialValue: false, group: ['card', 'page', 'seo'] }),
     defineField({ name: 'title', type: 'string', group: 'card', validation: (r) => r.required() }),
     slug(),
     defineField({ name: 'number', title: 'Number (01 to 09)', type: 'string', group: 'card' }),
@@ -206,7 +207,7 @@ const service = defineType({
     { ...seo, group: 'seo' },
   ],
   orderings: [{ title: 'Number', name: 'num', by: [{ field: 'number', direction: 'asc' }] }],
-  preview: { select: { title: 'title', subtitle: 'number', media: 'cardImage' } },
+  preview: { select: { title: 'title', subtitle: 'number', media: 'cardImage', hidden: 'hidden' }, prepare: ({ hidden, subtitle, ...v }) => ({ ...v, subtitle: hidden ? `Hidden · ${subtitle || ''}` : subtitle }) },
 })
 
 const project = defineType({
@@ -219,6 +220,7 @@ const project = defineType({
     { name: 'seo', title: 'SEO' },
   ],
   fields: [
+    defineField({ name: 'hidden', title: 'Hide this page', description: 'Turn on and publish to take this page off the website (menus, links and Google). Turn off to bring it back.', type: 'boolean', initialValue: false, group: ['basics', 'story', 'seo'] }),
     defineField({ name: 'title', type: 'text', rows: 2, description: RICH_HELP, group: 'basics', validation: (r) => r.required() }),
     defineField({ name: 'cardTitle', title: 'Short name for cards', type: 'string', group: 'basics' }),
     slug('cardTitle'),
@@ -293,7 +295,7 @@ const project = defineType({
     }),
     { ...seo, group: 'seo' },
   ],
-  preview: { select: { title: 'cardTitle', subtitle: 'tag', media: 'heroImage' } },
+  preview: { select: { title: 'cardTitle', subtitle: 'tag', media: 'heroImage', hidden: 'hidden' }, prepare: ({ hidden, subtitle, ...v }) => ({ ...v, subtitle: hidden ? `Hidden · ${subtitle || ''}` : subtitle }) },
 })
 
 const author = defineType({
@@ -319,6 +321,7 @@ const article = defineType({
     { name: 'seo', title: 'SEO' },
   ],
   fields: [
+    defineField({ name: 'hidden', title: 'Hide this page', description: 'Turn on and publish to take this page off the website (menus, links and Google). Turn off to bring it back.', type: 'boolean', initialValue: false, group: ['content', 'extras', 'seo'] }),
     defineField({ name: 'title', type: 'text', rows: 2, description: RICH_HELP, group: 'content', validation: (r) => r.required() }),
     slug(),
     defineField({ name: 'category', type: 'string', group: 'content', options: { list: [{ title: 'Experiences', value: 'experiences' }, { title: 'Guest experience', value: 'guest-experience' }, { title: 'Property', value: 'property' }, { title: 'Business', value: 'business' }] }, validation: (r) => r.required() }),
@@ -343,7 +346,7 @@ const article = defineType({
     },
   ],
   orderings: [{ title: 'Newest', name: 'newest', by: [{ field: 'publishedAt', direction: 'desc' }] }],
-  preview: { select: { title: 'title', subtitle: 'publishedAt', media: 'heroImage' } },
+  preview: { select: { title: 'title', subtitle: 'publishedAt', media: 'heroImage', hidden: 'hidden' }, prepare: ({ hidden, subtitle, ...v }) => ({ ...v, subtitle: hidden ? `Hidden · ${subtitle || ''}` : subtitle }) },
 })
 
 const testimonial = defineType({
@@ -415,6 +418,7 @@ const legalPage = defineType({
   title: 'Legal page',
   type: 'document',
   fields: [
+    defineField({ name: 'hidden', title: 'Hide this page', description: 'Turn on and publish to take this page off the website (menus, links and Google). Turn off to bring it back.', type: 'boolean', initialValue: false }),
     defineField({ name: 'title', type: 'string', validation: (r) => r.required() }),
     slug(),
     defineField({ name: 'updatedAt', title: 'Last updated', type: 'date' }),

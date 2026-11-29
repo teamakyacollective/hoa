@@ -21,8 +21,8 @@ export const hiddenPaths = (s: Settings) => (Object.keys(LIVE_PATHS) as LiveKey[
  * CSS that removes every link to a switched-off page (menus, footer, buttons, cards), plus anything tagged
  * data-live="/path" (whole sections that only make sense when that page is live).
  */
-export function hiddenCss(s: Settings) {
-  const paths = hiddenPaths(s)
+export function hiddenCss(s: Settings, extra: string[] = []) {
+  const paths = [...hiddenPaths(s), ...extra]
   if (!paths.length) return ''
   const links = (p: string) => [`a[href="${p}"]`, `a[href^="${p}/"]`, `a[href^="${p}?"]`, `a[href^="${p}#"]`]
   const sel = paths.flatMap((p) => [...links(p), ...links(p).map((l) => `li:has(> ${l})`), `[data-live="${p}"]`])

@@ -1,7 +1,7 @@
 import { Footer } from '@/components/Footer'
 import { Mark } from '@/components/Mark'
 import { SiteShell } from '@/components/SiteShell'
-import { getLegalSlugs, getServices, getSettings } from '@/lib/content'
+import { getHiddenItemPaths, getLegalSlugs, getServices, getSettings } from '@/lib/content'
 import { hiddenCss } from '@/lib/live'
 import { JsonLd, organizationLd, pageMeta, websiteLd } from '@/lib/seo'
 
@@ -15,9 +15,9 @@ export async function generateMetadata() {
 }
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
-  const [settings, services, legal] = await Promise.all([getSettings(), getServices(), getLegalSlugs()])
+  const [settings, services, legal, hiddenItems] = await Promise.all([getSettings(), getServices(), getLegalSlugs(), getHiddenItemPaths()])
   const nav = services.map((s) => ({ slug: s.slug, number: s.number, title: s.title }))
-  const hide = hiddenCss(settings)
+  const hide = hiddenCss(settings, hiddenItems)
   return (
     <>
       {hide && <style>{hide}</style>}
