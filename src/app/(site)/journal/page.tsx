@@ -43,7 +43,7 @@ export default async function JournalPage() {
         <section className="sec wrap" aria-label="Featured article">
           <Link className="fp fade" href={articleHref(featured)}>
             <span className="fp-ph">
-              <Pic img={featured.heroImage} sizes="(max-width: 720px) 100vw, 60vw" decorative />
+              <Pic img={featured.heroImage} sizes="(max-width: 720px) 100vw, 60vw" priority decorative />
               <span className="wk-tag">{p.featured.label}</span>
             </span>
             <span className="fp-tx">

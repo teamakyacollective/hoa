@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import Link from 'next/link'
 import type { Article, ClientLogo, Project, Service } from '@/content/types'
 import { articleCategories } from '@/content/collections'
@@ -70,7 +71,15 @@ export function LogoTile({ l, i, cls = 'lt' }: { l: ClientLogo; i: number; cls?:
   const size = SIZES[i % SIZES.length]
   const inner = l.logo ? (
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={l.logo.src} alt={l.name} loading="lazy" width={l.logo.width} height={l.logo.height} />
+    <img
+      src={l.logo.src}
+      alt={l.name}
+      loading="lazy"
+      width={l.logo.width}
+      height={l.logo.height}
+      // Same visual area for every logo: square marks get taller, long wordmarks shorter.
+      style={l.logo.width && l.logo.height ? ({ '--lh': Math.min(1, Math.max(0.45, Math.sqrt(l.logo.height / l.logo.width))).toFixed(3) } as CSSProperties) : undefined}
+    />
   ) : (
     l.name
   )
