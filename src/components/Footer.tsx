@@ -57,9 +57,7 @@ export function Footer({ settings, services, legal }: Props) {
           </div>
         )}
       </div>
-      <div className="word" aria-hidden="true">
-        House of <em>Aikyaa</em>
-      </div>
+      <div className="word-logo" aria-hidden="true" />
       <div className="foot-base">
         <span>
           © {year} {settings.siteName}

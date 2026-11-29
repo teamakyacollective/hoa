@@ -1773,3 +1773,6 @@ button[disabled]{opacity:.6;cursor:progress}
 
 /* Statement: keep each photo pill on the same line as its word, so the lines never re-wrap */
 .state h2 .sw{white-space:nowrap}
+
+/* Footer: the large faded hoa logo */
+.word-logo{margin:48px auto 0;width:min(100%,62cqi);aspect-ratio:1230/604;background:linear-gradient(180deg,#E9E1D5 20%,var(--bg));-webkit-mask:url(/brand/logo-mark.png) center/contain no-repeat;mask:url(/brand/logo-mark.png) center/contain no-repeat;user-select:none}
