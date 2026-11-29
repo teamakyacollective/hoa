@@ -57,7 +57,7 @@ export const singletons = SINGLETONS.map(({ key, id, title }) => {
   const fields = inferFields(pageDefaults[key] as Record<string, unknown>, key, hints).map((f) =>
     key === 'settings' && SETTINGS_HELP[f.name] ? { ...f, description: SETTINGS_HELP[f.name] } : f,
   )
-  return defineType({ name: id, title, type: 'document', fields, preview: { prepare: () => ({ title }) } })
+  return defineType({ name: id, title, type: 'document', fields, preview: { select: { id: '_id' }, prepare: () => ({ title }) } })
 })
 export const singletonIds = SINGLETONS.map((s) => s.id)
 

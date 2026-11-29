@@ -6,6 +6,7 @@ import { structureTool } from 'sanity/structure'
 import { sanityApiVersion, sanityDataset, sanityProjectId } from './src/lib/env'
 import { schemaTypes, singletonIds } from './src/sanity/schemaTypes'
 import { structure } from './src/sanity/structure'
+import { starterTool } from './src/sanity/StarterTool'
 
 export default defineConfig({
   name: 'house-of-aikyaa',
@@ -21,5 +22,5 @@ export default defineConfig({
   document: {
     actions: (input, ctx) => (singletonIds.includes(ctx.schemaType) ? input.filter(({ action }) => action && ['publish', 'discardChanges', 'restore'].includes(action)) : input),
   },
-  plugins: [structureTool({ structure }), visionTool({ defaultApiVersion: sanityApiVersion })],
+  plugins: [structureTool({ structure }), visionTool({ defaultApiVersion: sanityApiVersion }), starterTool()],
 })
