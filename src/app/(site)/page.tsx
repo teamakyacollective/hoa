@@ -76,10 +76,12 @@ export default async function HomePage() {
           {p.statement.lead}{' '}
           {p.statement.words.map((w, i) => (
             <span key={i}>
+              <span className="sw">
               <span className="inl">
                 <Pic img={w.image} sizes="120px" decorative />
               </span>{' '}
-              {w.text}{' '}
+              {w.text}
+              </span>{' '}
             </span>
           ))}
           <em>{p.statement.end}</em>
