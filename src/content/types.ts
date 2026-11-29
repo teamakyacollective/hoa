@@ -1,4 +1,4 @@
-import type { PortableTextBlock } from '@portabletext/react'
+export type PTNode = { _type: string; _key?: string; [k: string]: unknown }
 import type { Img } from '@/lib/img'
 
 export type { Img }
@@ -77,7 +77,7 @@ export type Article = {
   publishedAt: string
   updatedAt: string
   author: Author | null
-  body: PortableTextBlock[]
+  body: PTNode[]
   faq: { question: string; answer: string }[]
   tags: string[]
   cta: { eyebrow: string; text: string; label: string; href: string } | null
@@ -93,4 +93,4 @@ export type ClientLogo = { name: string; logo: Img | null; url: string; placehol
 export type TeamMember = { name: string; role: string; photo: Img | null; placeholder?: boolean }
 export type ManagedProperty = { name: string; type: string; location: string; sleeps: string; image: Img; url: string; placeholder?: boolean }
 export type ExperienceEvent = { title: string; date: string; type: string; venue: string; city: string; image: Img; url: string; placeholder?: boolean }
-export type LegalPage = { slug: string; title: string; body: PortableTextBlock[]; updatedAt: string }
+export type LegalPage = { slug: string; title: string; body: PTNode[]; updatedAt: string }
