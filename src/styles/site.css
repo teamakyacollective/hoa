@@ -1855,3 +1855,16 @@ button[disabled]{opacity:.6;cursor:progress}
 :where(:not(.pg-home)) .glance .g-cell{min-width:0;gap:14px}
 .wy-n,.ten-list .n,.rise .st .n{line-height:1.05!important}
 .hv h1 .mk{padding:.12em .08em .22em 0;margin:-.12em -.08em -.22em 0}
+
+/* ---------- Tighter, even section rhythm ---------- */
+.site .sec,.site:where(:not(.pg-home)) .sec,.moments,.voice{padding-bottom:clamp(64px,6.4cqi,104px)}
+.state{padding-block:clamp(56px,5.6cqi,96px)}
+.logos,.pg-home .logos{padding-top:clamp(48px,5cqi,80px);padding-bottom:clamp(16px,2cqi,32px)}
+.cta{padding-bottom:clamp(40px,4cqi,64px)}
+/* Client logos in their own colours from the start */
+.cl-logo,.lt img,.lg-c img{filter:none!important;opacity:1!important;mix-blend-mode:normal}
+.lt:hover img,.lg-c:hover img{transform:scale(1.04)}
+.lt img,.lg-c img{transition:transform .4s var(--ease)}
+.site .a2-hero{padding-bottom:clamp(56px,5.6cqi,92px)}
+.logos,.pg-home .logos{padding-top:clamp(40px,4cqi,64px)}
+.pg-home .state{padding-top:clamp(40px,4cqi,72px)}
