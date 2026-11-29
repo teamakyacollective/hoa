@@ -1781,3 +1781,5 @@ button[disabled]{opacity:.6;cursor:progress}
 .lt img,.lg-c img{max-width:72%;max-height:clamp(40px,4.6cqi,66px);width:auto;height:auto;object-fit:contain;filter:grayscale(1);opacity:.62;mix-blend-mode:multiply;transition:filter .4s,opacity .4s}
 .lt:hover img,.lg-c:hover img{filter:none;opacity:1}
 @container site (max-width:720px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid .lt{height:72px}.lt img{max-height:48px}}
+/* Logo tiles: no card, logos sit straight on the page background */
+.lgrid .lt,.lg-c:has(img){background:none;border:0;box-shadow:none}
