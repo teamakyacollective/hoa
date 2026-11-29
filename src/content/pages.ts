@@ -485,6 +485,20 @@ export const work = {
   featured: { label: 'Featured', ctaLabel: 'Read the case study' },
   all: { eyebrow: 'All projects', heading: 'Browse by *type.*', allLabel: 'All' },
   clients: { eyebrow: 'Clients & partners', heading: "Who we've *worked with.*" },
+  /** Section headings used on every case study page. */
+  caseStudy: {
+    overview: { eyebrow: 'Overview', heading: 'The project *in brief.*' },
+    challenge: { eyebrow: 'The challenge', heading: 'What needed *to change.*' },
+    approach: { eyebrow: 'Our approach', heading: 'Three ideas *behind it.*' },
+    process: { eyebrow: 'The process', heading: 'Phase by *phase.*' },
+    services: { eyebrow: 'Services involved', heading: 'What we *brought in.*' },
+    execution: { eyebrow: 'Execution', heading: 'On *the ground.*' },
+    results: { eyebrow: 'Results', heading: 'What *changed.*' },
+    learnings: { eyebrow: 'Learnings', heading: 'What we *learned.*' },
+    credits: { eyebrow: 'Credits', heading: 'The people *behind it.*' },
+    nextLabel: 'Next project',
+    backLabel: 'Back to all work',
+  },
 }
 
 export const journal = {

@@ -1762,3 +1762,6 @@ button[disabled]{opacity:.6;cursor:progress}
 .nf h1 em{font-family:var(--serif);font-weight:500;color:var(--accent)}
 .nf p{color:var(--mute);margin:18px 0 28px}
 .site.menu-open .mmenu{position:fixed;overflow-y:auto;height:100vh;height:100dvh;-webkit-overflow-scrolling:touch}
+[data-more]{display:contents}
+[data-more][hidden]{display:none}
+.cti-list .cti-row{display:flex;align-items:center;gap:14px;min-height:74px;border-bottom:1px solid var(--line)}
