@@ -1793,10 +1793,6 @@ button[disabled]{opacity:.6;cursor:progress}
 .lgrid.pre .lg-in{opacity:0;transform:translateY(18px)}
 .lg-in>.lt{width:100%}
 
-/* Home services strip: no band or borders, soft edges, moves with scroll (Marquee.tsx) */
-.marq{border-block:0;background:none;padding-block:clamp(10px,1.6cqi,24px);-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.marq-row{animation:none;will-change:transform}
-.marq-row>span{font-size:clamp(30px,3.6cqi,56px)}
-.marq-row i{transition:transform .6s var(--ease)}
-.marq-row i:hover{transform:scale(1.12)}
 @media (prefers-reduced-motion:reduce){.lg-in{transition:none}.lgrid.pre .lg-in{opacity:1;transform:none}}
+.pg-home .logos{padding-top:clamp(64px,7cqi,110px)}
+@container site (max-width:720px){.logos-head::before,.logos-head::after{display:none}}
