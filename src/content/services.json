@@ -1,0 +1,1191 @@
+[
+ {
+  "slug": "concept-development",
+  "number": "01",
+  "title": "Concept Development & Feasibility",
+  "cardBlurb": "Test the idea before you invest.",
+  "cardImage": "path",
+  "isCore": false,
+  "heroTitle": "Concept development\n*& feasibility.*",
+  "heroLede": "Test the idea, the market and the numbers before you commit.",
+  "heroCta": "Test my idea",
+  "heroImage": "path",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "What we look at",
+   "heading": "Four questions, *answered early.*",
+   "items": [
+    {
+     "title": "Concept",
+     "text": "What makes it different",
+     "image": "illustrated"
+    },
+    {
+     "title": "Market",
+     "text": "Who will come, and why",
+     "image": "farm-walk"
+    },
+    {
+     "title": "Opportunity",
+     "text": "Gaps worth filling",
+     "image": "path"
+    },
+    {
+     "title": "Feasibility",
+     "text": "Will the numbers work?",
+     "image": "reading"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Clarity",
+     "text": "Know exactly what you are building."
+    },
+    {
+     "title": "Lower risk",
+     "text": "Spot problems before they cost money."
+    },
+    {
+     "title": "A clear plan",
+     "text": "A direction you can act on."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Idea & positioning",
+    "Market study",
+    "Audience profile",
+    "Competitor review",
+    "Location fit",
+    "Revenue model",
+    "Cost estimate",
+    "Go or no-go summary"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "First-time founders",
+    "Businesses adding a new concept",
+    "Property owners",
+    "Restaurants & cafés",
+    "Travel & experience brands"
+   ]
+  },
+  "related": [
+   "legal-compliance",
+   "space-design-planning",
+   "revenue-optimisation"
+  ],
+  "icon": "bulb",
+  "tint": "peach",
+  "homeBlurb": "Know the idea works before you build.",
+  "shortTitle": "Concept Development"
+ },
+ {
+  "slug": "legal-compliance",
+  "number": "02",
+  "title": "Legal & Compliance Structure",
+  "cardBlurb": "Licences and compliance, set up right.",
+  "cardImage": "reading",
+  "isCore": false,
+  "heroTitle": "Legal & compliance\n*structure.*",
+  "heroLede": "Licences, registrations and compliance, set up right from day one.",
+  "heroCta": "Get set up",
+  "heroImage": "reading",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "What we cover",
+   "heading": "Four things, *sorted.*",
+   "items": [
+    {
+     "title": "Structure",
+     "text": "The right setup for your business",
+     "image": "workshop"
+    },
+    {
+     "title": "Licences",
+     "text": "What you need to operate",
+     "image": "reading"
+    },
+    {
+     "title": "Registrations",
+     "text": "Tax, trade and local filings",
+     "image": "path"
+    },
+    {
+     "title": "Compliance",
+     "text": "Staying on the right side",
+     "image": "grove"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Peace of mind",
+     "text": "Nothing missed, nothing left to chance."
+    },
+    {
+     "title": "Faster launch",
+     "text": "The right order, without delays."
+    },
+    {
+     "title": "Ready to grow",
+     "text": "A structure that scales with you."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Requirement mapping",
+    "Business structure",
+    "Licence applications",
+    "Registrations",
+    "Documentation",
+    "Safety & hygiene norms",
+    "House rules & policies",
+    "Compliance calendar"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "New hospitality businesses",
+    "Homestays & villas",
+    "Restaurants & cafés",
+    "Event venues",
+    "Businesses expanding"
+   ]
+  },
+  "related": [
+   "concept-development",
+   "hr-staffing",
+   "space-design-planning"
+  ],
+  "icon": "shield",
+  "tint": "sage",
+  "homeBlurb": "Licences and registrations, sorted from day one.",
+  "shortTitle": "Legal & Compliance"
+ },
+ {
+  "slug": "space-design-planning",
+  "number": "03",
+  "title": "Space & Design Planning",
+  "cardBlurb": "Spaces planned around guests.",
+  "cardImage": "grove",
+  "isCore": false,
+  "heroTitle": "Space & design\n*planning.*",
+  "heroLede": "Spaces planned around their purpose, your guests and how people move.",
+  "heroCta": "Plan my space",
+  "heroImage": "grove",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "What we plan",
+   "heading": "Spaces that *work.*",
+   "items": [
+    {
+     "title": "Purpose",
+     "text": "What the space is for",
+     "image": "path"
+    },
+    {
+     "title": "Guest flow",
+     "text": "How people move and feel",
+     "image": "lawn"
+    },
+    {
+     "title": "Function",
+     "text": "Rooms, kitchens, back of house",
+     "image": "workshop"
+    },
+    {
+     "title": "Atmosphere",
+     "text": "Look, light and mood",
+     "image": "sunset-picnic"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Better stays",
+     "text": "Spaces that feel right to guests."
+    },
+    {
+     "title": "Smoother operations",
+     "text": "Less friction for your team."
+    },
+    {
+     "title": "Smarter spend",
+     "text": "Build once, build right."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Space brief",
+    "Guest profile",
+    "Layout & zoning",
+    "Flow planning",
+    "Back-of-house needs",
+    "Design direction",
+    "Partner coordination",
+    "Execution oversight"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "New properties",
+    "Renovations",
+    "Restaurants & cafés",
+    "Event venues",
+    "Homestays & villas"
+   ]
+  },
+  "related": [
+   "concept-development",
+   "guest-experience-design",
+   "menu-engineering"
+  ],
+  "icon": "layout",
+  "tint": "butter",
+  "homeBlurb": "Spaces planned around guests and use.",
+  "shortTitle": "Space & Design Planning"
+ },
+ {
+  "slug": "hr-staffing",
+  "number": "04",
+  "title": "HR & Staffing",
+  "cardBlurb": "The right team, hired and trained.",
+  "cardImage": "workshop",
+  "isCore": false,
+  "heroTitle": "HR &\n*staffing.*",
+  "heroLede": "The right team, with clear roles, good hiring and proper training.",
+  "heroCta": "Build my team",
+  "heroImage": "workshop",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "What we build",
+   "heading": "A team that *delivers.*",
+   "items": [
+    {
+     "title": "Structure",
+     "text": "The team you actually need",
+     "image": "workshop"
+    },
+    {
+     "title": "Roles",
+     "text": "Clear responsibilities for each",
+     "image": "reading"
+    },
+    {
+     "title": "Hiring",
+     "text": "Finding the right people",
+     "image": "farm-walk"
+    },
+    {
+     "title": "Training",
+     "text": "Standards everyone follows",
+     "image": "lawn"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Right-sized team",
+     "text": "No gaps, no excess."
+    },
+    {
+     "title": "Consistent service",
+     "text": "Every guest, every shift."
+    },
+    {
+     "title": "People who stay",
+     "text": "Everyone knows what is expected."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Staffing plan",
+    "Team structure",
+    "Role descriptions",
+    "Recruitment process",
+    "Interview support",
+    "Onboarding",
+    "Training programmes",
+    "Service standards"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "New openings",
+    "Growing businesses",
+    "Hotels & homestays",
+    "Restaurants & cafés",
+    "Event venues"
+   ]
+  },
+  "related": [
+   "guest-experience-design",
+   "menu-engineering",
+   "legal-compliance"
+  ],
+  "icon": "people",
+  "tint": "blush",
+  "homeBlurb": "Roles, hiring and training for the right team.",
+  "shortTitle": "HR & Staffing"
+ },
+ {
+  "slug": "menu-engineering",
+  "number": "05",
+  "title": "Menu Engineering",
+  "cardBlurb": "Menus guests love, priced to profit.",
+  "cardImage": "sunset-picnic",
+  "isCore": false,
+  "heroTitle": "Menu\n*engineering.*",
+  "heroLede": "Menus guests love, priced and structured to make money.",
+  "heroCta": "Improve my menu",
+  "heroImage": "sunset-picnic",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "What we work on",
+   "heading": "Every dish, *earning its place.*",
+   "items": [
+    {
+     "title": "Development",
+     "text": "What to serve, and why",
+     "image": "sunset-picnic"
+    },
+    {
+     "title": "Pricing",
+     "text": "Prices that guests accept",
+     "image": "farm-walk"
+    },
+    {
+     "title": "Offering",
+     "text": "A sharper, better range",
+     "image": "party-games"
+    },
+    {
+     "title": "Structure",
+     "text": "A layout that guides choice",
+     "image": "illustrated"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Better margins",
+     "text": "Every dish pulls its weight."
+    },
+    {
+     "title": "Easier choices",
+     "text": "Menus guests read with ease."
+    },
+    {
+     "title": "Less waste",
+     "text": "Fewer dishes that do not sell."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Menu review",
+    "Dish costing",
+    "Pricing strategy",
+    "Profit mapping",
+    "Range edit",
+    "Menu layout",
+    "Kitchen fit",
+    "Seasonal updates"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "Restaurants & cafés",
+    "Hotels & resorts",
+    "Homestays serving food",
+    "Food-led businesses",
+    "Event venues"
+   ]
+  },
+  "related": [
+   "space-design-planning",
+   "revenue-optimisation",
+   "hr-staffing"
+  ],
+  "icon": "cutlery",
+  "tint": "mist",
+  "homeBlurb": "Menus guests love that also make sense commercially.",
+  "shortTitle": "Menu Engineering"
+ },
+ {
+  "slug": "guest-experience-design",
+  "number": "06",
+  "title": "Guest Experience Design",
+  "cardBlurb": "Every touchpoint, before and after the stay.",
+  "cardImage": "lawn",
+  "isCore": false,
+  "heroTitle": "Guest experience\n*design.*",
+  "heroLede": "Meaningful journeys across every touchpoint, from discovery to after the stay.",
+  "heroCta": "Design the journey",
+  "heroImage": "lawn",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "Every touchpoint",
+   "heading": "The whole *guest journey.*",
+   "items": [
+    {
+     "title": "Discovery & booking",
+     "text": "First impressions online",
+     "image": "illustrated"
+    },
+    {
+     "title": "Arrival",
+     "text": "A welcome that sets the tone",
+     "image": "path"
+    },
+    {
+     "title": "Stay",
+     "text": "Moments worth remembering",
+     "image": "lawn"
+    },
+    {
+     "title": "After the visit",
+     "text": "Reasons to return",
+     "image": "sunset-picnic"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Better reviews",
+     "text": "Guests say it for you."
+    },
+    {
+     "title": "More repeat guests",
+     "text": "People come back."
+    },
+    {
+     "title": "Word of mouth",
+     "text": "Stays worth talking about."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Journey mapping",
+    "Touchpoint audit",
+    "Welcome rituals",
+    "In-stay experiences",
+    "Service scripts",
+    "Guest communication",
+    "Feedback loop",
+    "Post-stay engagement"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "Hotels & resorts",
+    "Homestays & villas",
+    "Restaurants & cafés",
+    "Travel companies",
+    "Experience brands"
+   ]
+  },
+  "related": [
+   "experiential-marketing-events",
+   "hr-staffing",
+   "branding-social-media"
+  ],
+  "icon": "heartSm",
+  "tint": "sage",
+  "homeBlurb": "Every touchpoint, from booking to the stay and after.",
+  "shortTitle": "Guest Experience Design"
+ },
+ {
+  "slug": "revenue-optimisation",
+  "number": "07",
+  "title": "Revenue Optimisation",
+  "cardBlurb": "Pricing and offerings that lift revenue.",
+  "cardImage": "farm-walk",
+  "isCore": false,
+  "heroTitle": "Revenue\n*optimisation.*",
+  "heroLede": "More from what you already have, through pricing, offerings and partnerships.",
+  "heroCta": "Grow my revenue",
+  "heroImage": "farm-walk",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "Where we look",
+   "heading": "Four levers *for growth.*",
+   "items": [
+    {
+     "title": "Pricing",
+     "text": "Right price, right time",
+     "image": "reading"
+    },
+    {
+     "title": "New products",
+     "text": "Offerings guests want",
+     "image": "party-games"
+    },
+    {
+     "title": "Add-ons",
+     "text": "More value per guest",
+     "image": "sunset-picnic"
+    },
+    {
+     "title": "Partnerships",
+     "text": "Reach new audiences",
+     "image": "workshop"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Higher revenue",
+     "text": "From the same space and team."
+    },
+    {
+     "title": "Better margins",
+     "text": "Less leakage, more profit."
+    },
+    {
+     "title": "Fuller calendar",
+     "text": "Quiet periods, put to work."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Revenue review",
+    "Pricing strategy",
+    "Product ideas",
+    "Add-ons & packages",
+    "Partnership plan",
+    "Channel mix",
+    "Space utilisation",
+    "Performance tracking"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "Hotels & homestays",
+    "Restaurants & cafés",
+    "Event venues",
+    "Travel companies",
+    "Property owners"
+   ]
+  },
+  "related": [
+   "menu-engineering",
+   "experiential-marketing-events",
+   "branding-social-media"
+  ],
+  "icon": "trend",
+  "tint": "butter",
+  "homeBlurb": "Pricing, new offerings and partnerships.",
+  "shortTitle": "Revenue Optimisation"
+ },
+ {
+  "slug": "branding-social-media",
+  "number": "08",
+  "title": "Branding & Social Media",
+  "cardBlurb": "A brand people remember.",
+  "cardImage": "illustrated",
+  "isCore": false,
+  "heroTitle": "Branding &\n*social media.*",
+  "heroLede": "An identity, voice and presence that reach the right people.",
+  "heroCta": "Build my brand",
+  "heroImage": "illustrated",
+  "heroAlt": "",
+  "create": {
+   "eyebrow": "What we build",
+   "heading": "A brand *people remember.*",
+   "items": [
+    {
+     "title": "Identity",
+     "text": "Name, look and feel",
+     "image": "illustrated"
+    },
+    {
+     "title": "Communication",
+     "text": "Your voice and story",
+     "image": "reading"
+    },
+    {
+     "title": "Digital presence",
+     "text": "Website and listings",
+     "image": "path"
+    },
+    {
+     "title": "Content",
+     "text": "Social media that connects",
+     "image": "garden-dance"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Clear identity",
+     "text": "People know what you stand for."
+    },
+    {
+     "title": "Right audience",
+     "text": "Reaching the guests you want."
+    },
+    {
+     "title": "Steady presence",
+     "text": "Seen consistently, not sometimes."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Everything, *covered.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Brand strategy",
+    "Positioning",
+    "Visual identity",
+    "Brand voice",
+    "Website direction",
+    "Social media plan",
+    "Content creation",
+    "Launch campaign"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals and where you are."
+    },
+    {
+     "title": "Assess",
+     "text": "We study what is there."
+    },
+    {
+     "title": "Plan",
+     "text": "A clear, costed plan."
+    },
+    {
+     "title": "Deliver",
+     "text": "Hands-on, with your team."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *projects.*",
+   "placeholders": [
+    {
+     "tag": "Project",
+     "image": "path"
+    },
+    {
+     "tag": "Project",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Project",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality.*",
+   "items": [
+    "New businesses",
+    "Rebrands",
+    "Hotels & homestays",
+    "Restaurants & cafés",
+    "Experience brands"
+   ]
+  },
+  "related": [
+   "experiential-marketing-events",
+   "guest-experience-design",
+   "revenue-optimisation"
+  ],
+  "icon": "star",
+  "tint": "peach",
+  "homeBlurb": "An identity and voice that reach the right guests.",
+  "shortTitle": "Branding & Social Media"
+ },
+ {
+  "slug": "experiential-marketing-events",
+  "number": "09",
+  "title": "Experiential Marketing & Event Curation",
+  "cardBlurb": "Experiences that build recall.",
+  "cardImage": "party-games",
+  "isCore": true,
+  "heroTitle": "Experiential marketing\n*& event curation.*",
+  "heroLede": "Experiences, events and campaigns that bring brands closer to the people they serve.",
+  "heroCta": "Plan an experience",
+  "heroImage": "garden-dance",
+  "heroAlt": "Guests dancing on a lawn at an outdoor event",
+  "create": {
+   "eyebrow": "What we create",
+   "heading": "Four ways to *be remembered.*",
+   "items": [
+    {
+     "title": "Experiences",
+     "text": "Workshops, trails, tastings, retreats",
+     "image": "party-games"
+    },
+    {
+     "title": "Events",
+     "text": "Launches, gatherings, celebrations",
+     "image": "sunset-picnic"
+    },
+    {
+     "title": "Brand collaborations",
+     "text": "Partners who share your audience",
+     "image": "workshop"
+    },
+    {
+     "title": "Campaigns",
+     "text": "Ideas that travel online and off",
+     "image": "illustrated"
+    }
+   ]
+  },
+  "outcomes": {
+   "eyebrow": "What you get",
+   "heading": "Built for *results.*",
+   "items": [
+    {
+     "title": "Stronger recall",
+     "text": "People remember how you made them feel."
+    },
+    {
+     "title": "Deeper engagement",
+     "text": "Guests take part, not just look on."
+    },
+    {
+     "title": "New business",
+     "text": "Bookings, partners and doors that open."
+    }
+   ]
+  },
+  "included": {
+   "eyebrow": "What's included",
+   "heading": "Idea to *last guest out.*",
+   "note": "Take the full package, or just the parts you need.",
+   "items": [
+    "Concept & theme",
+    "Audience & guest journey",
+    "Venue & partners",
+    "Design & styling",
+    "Vendors & logistics",
+    "Promotion & content",
+    "On-ground execution",
+    "Review & learnings"
+   ]
+  },
+  "steps": {
+   "eyebrow": "How it works",
+   "heading": "Four steps, *no surprises.*",
+   "items": [
+    {
+     "title": "Brief",
+     "text": "Your goals, audience and budget."
+    },
+    {
+     "title": "Concept",
+     "text": "An idea, a plan and a clear cost."
+    },
+    {
+     "title": "Produce",
+     "text": "Partners, vendors and every detail."
+    },
+    {
+     "title": "Deliver & review",
+     "text": "On the day, then what we learned."
+    }
+   ]
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "heading": "Recent *experiences.*",
+   "placeholders": [
+    {
+     "tag": "Event",
+     "image": "garden-dance"
+    },
+    {
+     "tag": "Experience",
+     "image": "farm-walk"
+    },
+    {
+     "tag": "Campaign",
+     "image": "lawn"
+    }
+   ]
+  },
+  "audience": {
+   "eyebrow": "Who it's for",
+   "heading": "Made for *hospitality brands.*",
+   "items": [
+    "Hotels & resorts",
+    "Homestays & villas",
+    "Restaurants & cafés",
+    "Travel companies & DMCs",
+    "Event venues",
+    "Experience-led brands"
+   ]
+  },
+  "related": [
+   "branding-social-media",
+   "guest-experience-design",
+   "revenue-optimisation"
+  ],
+  "icon": "star",
+  "tint": "peach",
+  "homeBlurb": "Events, brand collaborations and campaigns people remember.",
+  "shortTitle": "Experiential Marketing"
+ }
+]
