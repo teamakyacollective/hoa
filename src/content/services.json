@@ -6,89 +6,93 @@
   "cardBlurb": "Test the idea before you invest.",
   "cardImage": "path",
   "isCore": false,
-  "heroTitle": "Concept development\n*& feasibility.*",
-  "heroLede": "Test the idea, the market and the numbers before you commit.",
+  "heroTitle": "Test the idea\n*before you invest.*",
+  "heroLede": "Thinking of starting a hotel, resort, homestay, restaurant or travel business? We help you understand the concept, assess its potential and work out whether it makes business sense.",
   "heroCta": "Test my idea",
   "heroImage": "path",
   "heroAlt": "",
   "create": {
    "eyebrow": "What we look at",
-   "heading": "Four questions, *answered early.*",
+   "heading": "Four things *to get right.*",
    "items": [
     {
-     "title": "Concept",
-     "text": "What makes it different",
+     "title": "The concept",
+     "text": "What are you building, and what makes it stand out?",
      "image": "illustrated"
     },
     {
-     "title": "Market",
-     "text": "Who will come, and why",
+     "title": "The market",
+     "text": "Who is your audience, and what are they looking for?",
      "image": "farm-walk"
     },
     {
-     "title": "Opportunity",
-     "text": "Gaps worth filling",
+     "title": "The opportunity",
+     "text": "Where is the demand, and what gaps can your business address?",
      "image": "path"
     },
     {
-     "title": "Feasibility",
-     "text": "Will the numbers work?",
+     "title": "The feasibility",
+     "text": "What will it cost, how can it earn and is it viable?",
      "image": "reading"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "Clarity *before commitment.*",
    "items": [
     {
-     "title": "Clarity",
-     "text": "Know exactly what you are building."
+     "title": "A defined concept",
+     "text": "A clear business idea and positioning."
     },
     {
-     "title": "Lower risk",
-     "text": "Spot problems before they cost money."
+     "title": "Market understanding",
+     "text": "Insights into your audience and competition."
     },
     {
-     "title": "A clear plan",
-     "text": "A direction you can act on."
+     "title": "Financial direction",
+     "text": "Estimated costs, revenue potential and business viability."
+    },
+    {
+     "title": "A way forward",
+     "text": "Practical recommendations and next steps."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "The groundwork, *covered.*",
+   "note": "The scope can be tailored to your project and requirements.",
    "items": [
-    "Idea & positioning",
-    "Market study",
-    "Audience profile",
-    "Competitor review",
-    "Location fit",
+    "Concept development & positioning",
+    "Market & competitor research",
+    "Target audience profiling",
+    "Location assessment",
     "Revenue model",
-    "Cost estimate",
-    "Go or no-go summary"
+    "Preliminary cost estimates",
+    "Business feasibility assessment",
+    "Recommendations & development roadmap"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From idea *to action.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "We begin with your idea, objectives and requirements."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "We study the market, opportunity, location and business potential."
     },
     {
-     "title": "Plan",
-     "text": "A clear, costed plan."
+     "title": "Develop",
+     "text": "We put together the concept, financial estimates and development plan."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Take it forward",
+     "text": "We share our findings and can support you with the next stages of development and execution."
     }
    ]
   },
@@ -112,13 +116,15 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
-    "First-time founders",
-    "Businesses adding a new concept",
-    "Property owners",
+    "Aspiring entrepreneurs & founders",
+    "Hotels & resorts",
+    "Homestays & boutique properties",
     "Restaurants & cafés",
-    "Travel & experience brands"
+    "Retreats & wellness spaces",
+    "Travel brands & experience businesses",
+    "Property owners & investors"
    ]
   },
   "related": [
@@ -128,99 +134,99 @@
   ],
   "icon": "bulb",
   "tint": "peach",
-  "homeBlurb": "Know the idea works before you build.",
+  "homeBlurb": "Test the idea before you invest.",
   "shortTitle": "Concept Development"
  },
  {
   "slug": "legal-compliance",
   "number": "02",
   "title": "Legal & Compliance Structure",
-  "cardBlurb": "Licences and compliance, set up right.",
+  "cardBlurb": "Get the foundations right, from day one.",
   "cardImage": "reading",
   "isCore": false,
-  "heroTitle": "Legal & compliance\n*structure.*",
-  "heroLede": "Licences, registrations and compliance, set up right from day one.",
-  "heroCta": "Get set up",
+  "heroTitle": "Get the foundations\n*right, from day one.*",
+  "heroLede": "Starting or running a hospitality or travel business involves more than just a good idea. We help you understand the legal requirements, identify the necessary licences and registrations, and put the right compliance processes in place.",
+  "heroCta": "Get started",
   "heroImage": "reading",
   "heroAlt": "",
   "create": {
    "eyebrow": "What we cover",
-   "heading": "Four things, *sorted.*",
+   "heading": "Four things *to get right.*",
    "items": [
     {
-     "title": "Structure",
-     "text": "The right setup for your business",
+     "title": "Business structure",
+     "text": "Choosing an appropriate legal structure for your venture.",
      "image": "workshop"
     },
     {
      "title": "Licences",
-     "text": "What you need to operate",
+     "text": "Identifying the licences and permissions required to operate.",
      "image": "reading"
     },
     {
      "title": "Registrations",
-     "text": "Tax, trade and local filings",
+     "text": "Understanding applicable tax, trade and local registrations.",
      "image": "path"
     },
     {
      "title": "Compliance",
-     "text": "Staying on the right side",
+     "text": "Putting the necessary policies, documentation and processes in place.",
      "image": "grove"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "The right *groundwork to move forward.*",
    "items": [
     {
-     "title": "Peace of mind",
-     "text": "Nothing missed, nothing left to chance."
+     "title": "Clarity",
+     "text": "Know what your business needs to operate."
     },
     {
-     "title": "Faster launch",
-     "text": "The right order, without delays."
+     "title": "A smoother setup",
+     "text": "Understand the requirements and steps involved."
     },
     {
-     "title": "Ready to grow",
-     "text": "A structure that scales with you."
+     "title": "Compliance readiness",
+     "text": "Have the necessary documentation and processes organised."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "The essentials, *covered.*",
+   "note": "The scope depends on your business type, location and operational requirements.",
    "items": [
-    "Requirement mapping",
-    "Business structure",
-    "Licence applications",
-    "Registrations",
-    "Documentation",
-    "Safety & hygiene norms",
-    "House rules & policies",
-    "Compliance calendar"
+    "Legal requirement assessment",
+    "Business structure guidance",
+    "Licence & permission mapping",
+    "Registration support",
+    "Documentation & agreements",
+    "Safety & hygiene requirements",
+    "Policies & house rules",
+    "Compliance checklist & calendar"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From requirements *to readiness.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "We learn about your business, its activities and requirements."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "We identify the applicable legal, licensing and compliance requirements."
     },
     {
      "title": "Plan",
-     "text": "A clear, costed plan."
+     "text": "We outline the documentation, registrations and steps involved."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Implement",
+     "text": "We support the setup process and coordinate the necessary requirements with the relevant professionals and authorities."
     }
    ]
   },
@@ -244,13 +250,13 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
-    "New hospitality businesses",
-    "Homestays & villas",
+    "Aspiring entrepreneurs & founders",
+    "Hotels & resorts",
+    "Homestays & boutique properties",
     "Restaurants & cafés",
-    "Event venues",
-    "Businesses expanding"
+    "Event venues"
    ]
   },
   "related": [
@@ -260,99 +266,99 @@
   ],
   "icon": "shield",
   "tint": "sage",
-  "homeBlurb": "Licences and registrations, sorted from day one.",
+  "homeBlurb": "Get the foundations right, from day one.",
   "shortTitle": "Legal & Compliance"
  },
  {
   "slug": "space-design-planning",
   "number": "03",
   "title": "Space & Design Planning",
-  "cardBlurb": "Spaces planned around guests.",
+  "cardBlurb": "Spaces designed around people and purpose.",
   "cardImage": "grove",
   "isCore": false,
-  "heroTitle": "Space & design\n*planning.*",
-  "heroLede": "Spaces planned around their purpose, your guests and how people move.",
+  "heroTitle": "Spaces designed\n*around people and purpose.*",
+  "heroLede": "A well-planned space needs to look inviting and work well. We help plan hospitality spaces around their purpose, guest needs and everyday operations, from layouts and room planning to design direction.",
   "heroCta": "Plan my space",
   "heroImage": "grove",
   "heroAlt": "",
   "create": {
    "eyebrow": "What we plan",
-   "heading": "Spaces that *work.*",
+   "heading": "Four things *that shape a space.*",
    "items": [
     {
      "title": "Purpose",
-     "text": "What the space is for",
+     "text": "Defining how each space will be used and what it needs to offer.",
      "image": "path"
     },
     {
      "title": "Guest flow",
-     "text": "How people move and feel",
+     "text": "Planning how guests move through and experience the space.",
      "image": "lawn"
     },
     {
      "title": "Function",
-     "text": "Rooms, kitchens, back of house",
+     "text": "Making room for guest areas, kitchens, service areas and back-of-house operations.",
      "image": "workshop"
     },
     {
-     "title": "Atmosphere",
-     "text": "Look, light and mood",
+     "title": "Design direction",
+     "text": "Bringing together the look, feel, materials, lighting and overall atmosphere.",
      "image": "sunset-picnic"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "Spaces *that work better.*",
    "items": [
     {
-     "title": "Better stays",
-     "text": "Spaces that feel right to guests."
+     "title": "Better guest experiences",
+     "text": "Thoughtfully planned spaces that feel welcoming and comfortable."
     },
     {
      "title": "Smoother operations",
-     "text": "Less friction for your team."
+     "text": "Layouts that make everyday work easier for your team."
     },
     {
-     "title": "Smarter spend",
-     "text": "Build once, build right."
+     "title": "Smarter planning",
+     "text": "Better use of available space, resources and budget."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "From layout *to execution.*",
+   "note": "The scope can be tailored to your property, project stage and requirements.",
    "items": [
-    "Space brief",
-    "Guest profile",
+    "Space requirements & brief",
+    "Guest profile assessment",
     "Layout & zoning",
-    "Flow planning",
-    "Back-of-house needs",
-    "Design direction",
-    "Partner coordination",
+    "Guest & staff flow planning",
+    "Back-of-house planning",
+    "Design direction & references",
+    "Designer & vendor coordination",
     "Execution oversight"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From an empty space *to a clear plan.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "We understand your concept, space, budget and requirements."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "We evaluate the existing space, its potential and operational needs."
     },
     {
      "title": "Plan",
-     "text": "A clear, costed plan."
+     "text": "We develop layout recommendations, zoning and design direction."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Coordinate",
+     "text": "We work alongside your designers, vendors and project team to help bring the plan to life."
     }
    ]
   },
@@ -376,13 +382,13 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
-    "New properties",
-    "Renovations",
+    "Hotels & resorts",
+    "Homestays & boutique properties",
     "Restaurants & cafés",
-    "Event venues",
-    "Homestays & villas"
+    "Retreats & wellness spaces",
+    "Event venues"
    ]
   },
   "related": [
@@ -392,99 +398,97 @@
   ],
   "icon": "layout",
   "tint": "butter",
-  "homeBlurb": "Spaces planned around guests and use.",
-  "shortTitle": "Space & Design Planning"
+  "homeBlurb": "Spaces designed around people and purpose.",
+  "shortTitle": "Space & Design"
  },
  {
   "slug": "hr-staffing",
   "number": "04",
   "title": "HR & Staffing",
-  "cardBlurb": "The right team, hired and trained.",
+  "cardBlurb": "Build the right team for your business.",
   "cardImage": "workshop",
   "isCore": false,
-  "heroTitle": "HR &\n*staffing.*",
-  "heroLede": "The right team, with clear roles, good hiring and proper training.",
+  "heroTitle": "Build the right\n*team for your business.*",
+  "heroLede": "From deciding who you need to hire to defining roles and training your staff, we help you build a team that supports your business and delivers a consistent guest experience.",
   "heroCta": "Build my team",
   "heroImage": "workshop",
   "heroAlt": "",
   "create": {
-   "eyebrow": "What we build",
-   "heading": "A team that *delivers.*",
+   "eyebrow": "What we focus on",
+   "heading": "The people *behind your business.*",
    "items": [
     {
-     "title": "Structure",
-     "text": "The team you actually need",
+     "title": "Team structure",
+     "text": "Identifying the roles and number of people your business needs.",
      "image": "workshop"
     },
     {
-     "title": "Roles",
-     "text": "Clear responsibilities for each",
+     "title": "Roles & responsibilities",
+     "text": "Defining clear responsibilities and expectations for every role.",
      "image": "reading"
     },
     {
-     "title": "Hiring",
-     "text": "Finding the right people",
+     "title": "Recruitment",
+     "text": "Setting up hiring processes and finding the right people.",
      "image": "farm-walk"
     },
     {
-     "title": "Training",
-     "text": "Standards everyone follows",
+     "title": "Training & standards",
+     "text": "Preparing your team to deliver consistent service.",
      "image": "lawn"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "A team *that works better.*",
    "items": [
     {
-     "title": "Right-sized team",
-     "text": "No gaps, no excess."
+     "title": "Clearer roles",
+     "text": "Everyone knows what they are responsible for."
     },
     {
-     "title": "Consistent service",
-     "text": "Every guest, every shift."
+     "title": "Better service",
+     "text": "Staff are trained to meet your service standards."
     },
     {
-     "title": "People who stay",
-     "text": "Everyone knows what is expected."
+     "title": "Stronger operations",
+     "text": "The right people in the right roles, with fewer gaps."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "What's *included.*",
+   "note": "Choose the support you need, from team planning to training and onboarding.",
    "items": [
-    "Staffing plan",
-    "Team structure",
+    "Staffing plan & team structure",
     "Role descriptions",
-    "Recruitment process",
-    "Interview support",
-    "Onboarding",
+    "Recruitment process & interview support",
+    "Staff onboarding",
     "Training programmes",
     "Service standards"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From understanding your needs *to preparing your team.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "Your business, team requirements and service expectations."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "Existing roles, staffing gaps and operational needs."
     },
     {
      "title": "Plan",
-     "text": "A clear, costed plan."
+     "text": "A practical staffing and training plan based on your requirements."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Implement",
+     "text": "Support with hiring, onboarding and training your team."
     }
    ]
   },
@@ -508,12 +512,12 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
-    "New openings",
-    "Growing businesses",
-    "Hotels & homestays",
+    "Hotels & resorts",
     "Restaurants & cafés",
+    "Homestays & boutique properties",
+    "Retreats & wellness spaces",
     "Event venues"
    ]
   },
@@ -524,99 +528,99 @@
   ],
   "icon": "people",
   "tint": "blush",
-  "homeBlurb": "Roles, hiring and training for the right team.",
+  "homeBlurb": "Build the right team for your business.",
   "shortTitle": "HR & Staffing"
  },
  {
   "slug": "menu-engineering",
   "number": "05",
   "title": "Menu Engineering",
-  "cardBlurb": "Menus guests love, priced to profit.",
+  "cardBlurb": "A menu guests enjoy and your business can profit from.",
   "cardImage": "sunset-picnic",
   "isCore": false,
-  "heroTitle": "Menu\n*engineering.*",
-  "heroLede": "Menus guests love, priced and structured to make money.",
+  "heroTitle": "A menu guests *enjoy,*\nyour business can *profit from.*",
+  "heroLede": "We help restaurants and hospitality businesses review their menus, price dishes, improve offerings and make better use of ingredients to support both guest satisfaction and profitability.",
   "heroCta": "Improve my menu",
   "heroImage": "sunset-picnic",
   "heroAlt": "",
   "create": {
-   "eyebrow": "What we work on",
-   "heading": "Every dish, *earning its place.*",
+   "eyebrow": "What we focus on",
+   "heading": "Making *every dish count.*",
    "items": [
     {
-     "title": "Development",
-     "text": "What to serve, and why",
+     "title": "Menu development",
+     "text": "Deciding what to serve based on your concept and guests.",
      "image": "sunset-picnic"
     },
     {
-     "title": "Pricing",
-     "text": "Prices that guests accept",
+     "title": "Dish costing & pricing",
+     "text": "Understanding costs and setting prices that work for your business.",
      "image": "farm-walk"
     },
     {
-     "title": "Offering",
-     "text": "A sharper, better range",
+     "title": "Menu selection",
+     "text": "Refining your offerings around guest preferences and profitability.",
      "image": "party-games"
     },
     {
-     "title": "Structure",
-     "text": "A layout that guides choice",
+     "title": "Menu structure",
+     "text": "Organising the menu to make choices easier for guests.",
      "image": "illustrated"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "A menu *that works harder.*",
    "items": [
     {
      "title": "Better margins",
-     "text": "Every dish pulls its weight."
+     "text": "A clearer understanding of dish costs and profitability."
     },
     {
-     "title": "Easier choices",
-     "text": "Menus guests read with ease."
+     "title": "Better choices",
+     "text": "A focused menu that is easy for guests to navigate."
     },
     {
      "title": "Less waste",
-     "text": "Fewer dishes that do not sell."
+     "text": "Smarter use of ingredients and fewer underperforming dishes."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "What's *included.*",
+   "note": "Choose the support you need, from a menu review to a complete menu revamp.",
    "items": [
     "Menu review",
     "Dish costing",
     "Pricing strategy",
-    "Profit mapping",
-    "Range edit",
-    "Menu layout",
-    "Kitchen fit",
-    "Seasonal updates"
+    "Menu profitability analysis",
+    "Menu selection & refinement",
+    "Menu layout & structure",
+    "Kitchen & operational fit",
+    "Seasonal menu updates"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From reviewing your menu *to making it work better.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "Your concept, guests, menu and business goals."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "Dish costs, pricing, sales patterns and kitchen requirements."
     },
     {
-     "title": "Plan",
-     "text": "A clear, costed plan."
+     "title": "Recommend",
+     "text": "A practical plan for improving your menu and profitability."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Implement",
+     "text": "Work with your team to refine the menu and put changes into practice."
     }
    ]
   },
@@ -640,12 +644,11 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
     "Restaurants & cafés",
     "Hotels & resorts",
-    "Homestays serving food",
-    "Food-led businesses",
+    "Retreats & wellness spaces",
     "Event venues"
    ]
   },
@@ -656,99 +659,99 @@
   ],
   "icon": "cutlery",
   "tint": "mist",
-  "homeBlurb": "Menus guests love that also make sense commercially.",
+  "homeBlurb": "A menu guests enjoy and your business can profit from.",
   "shortTitle": "Menu Engineering"
  },
  {
   "slug": "guest-experience-design",
   "number": "06",
   "title": "Guest Experience Design",
-  "cardBlurb": "Every touchpoint, before and after the stay.",
+  "cardBlurb": "Make every part of the guest journey count.",
   "cardImage": "lawn",
   "isCore": false,
-  "heroTitle": "Guest experience\n*design.*",
-  "heroLede": "Meaningful journeys across every touchpoint, from discovery to after the stay.",
-  "heroCta": "Design the journey",
+  "heroTitle": "Make every part\n*of the guest journey count.*",
+  "heroLede": "A good guest experience goes beyond the stay itself. We help hospitality businesses improve every interaction, from the first enquiry and arrival to the stay and follow-up, creating experiences that guests remember and want to return to.",
+  "heroCta": "Design the guest journey",
   "heroImage": "lawn",
   "heroAlt": "",
   "create": {
    "eyebrow": "Every touchpoint",
-   "heading": "The whole *guest journey.*",
+   "heading": "From first impression *to lasting connection.*",
    "items": [
     {
      "title": "Discovery & booking",
-     "text": "First impressions online",
+     "text": "Making it easy for guests to find, understand and book your offering.",
      "image": "illustrated"
     },
     {
-     "title": "Arrival",
-     "text": "A welcome that sets the tone",
+     "title": "Arrival & welcome",
+     "text": "Creating a warm, seamless first impression.",
      "image": "path"
     },
     {
-     "title": "Stay",
-     "text": "Moments worth remembering",
+     "title": "The stay",
+     "text": "Improving service, communication and memorable guest moments.",
      "image": "lawn"
     },
     {
      "title": "After the visit",
-     "text": "Reasons to return",
+     "text": "Staying connected through feedback and thoughtful follow-ups.",
      "image": "sunset-picnic"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "Experiences *guests remember.*",
    "items": [
     {
-     "title": "Better reviews",
-     "text": "Guests say it for you."
+     "title": "Better guest feedback",
+     "text": "More consistent experiences that encourage positive reviews."
     },
     {
-     "title": "More repeat guests",
-     "text": "People come back."
+     "title": "Repeat visits",
+     "text": "Reasons for guests to choose you again."
     },
     {
-     "title": "Word of mouth",
-     "text": "Stays worth talking about."
+     "title": "Stronger word of mouth",
+     "text": "Experiences people enjoy sharing."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "What's *included.*",
+   "note": "Choose the support you need, from reviewing existing guest experiences to designing the complete journey.",
    "items": [
-    "Journey mapping",
-    "Touchpoint audit",
-    "Welcome rituals",
-    "In-stay experiences",
-    "Service scripts",
+    "Guest journey mapping",
+    "Guest touchpoint review",
+    "Welcome & arrival experience",
+    "In-stay experience planning",
+    "Service guidelines & scripts",
     "Guest communication",
-    "Feedback loop",
+    "Feedback & review processes",
     "Post-stay engagement"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From understanding your guests *to improving their experience.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "Your business, guests and current service experience."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "Existing touchpoints and areas that need attention."
     },
     {
      "title": "Plan",
-     "text": "A clear, costed plan."
+     "text": "Practical recommendations and an improved guest journey."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Implement",
+     "text": "Work with your team to put the changes into practice."
     }
    ]
   },
@@ -772,13 +775,13 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
     "Hotels & resorts",
-    "Homestays & villas",
+    "Homestays & boutique properties",
     "Restaurants & cafés",
-    "Travel companies",
-    "Experience brands"
+    "Retreats & wellness spaces",
+    "Travel brands & experience businesses"
    ]
   },
   "related": [
@@ -788,99 +791,99 @@
   ],
   "icon": "heartSm",
   "tint": "sage",
-  "homeBlurb": "Every touchpoint, from booking to the stay and after.",
-  "shortTitle": "Guest Experience Design"
+  "homeBlurb": "Make every part of the guest journey count.",
+  "shortTitle": "Guest Experience"
  },
  {
   "slug": "revenue-optimisation",
   "number": "07",
   "title": "Revenue Optimisation",
-  "cardBlurb": "Pricing and offerings that lift revenue.",
+  "cardBlurb": "Make more of what your business already has.",
   "cardImage": "farm-walk",
   "isCore": false,
-  "heroTitle": "Revenue\n*optimisation.*",
-  "heroLede": "More from what you already have, through pricing, offerings and partnerships.",
+  "heroTitle": "Make more of\n*what your business already has.*",
+  "heroLede": "We help hospitality businesses identify opportunities to increase revenue through better pricing, new offerings, additional services and strategic partnerships, making better use of existing spaces and resources.",
   "heroCta": "Grow my revenue",
   "heroImage": "farm-walk",
   "heroAlt": "",
   "create": {
    "eyebrow": "Where we look",
-   "heading": "Four levers *for growth.*",
+   "heading": "Four ways *to grow your revenue.*",
    "items": [
     {
      "title": "Pricing",
-     "text": "Right price, right time",
+     "text": "Setting prices that reflect demand, value and seasonality.",
      "image": "reading"
     },
     {
-     "title": "New products",
-     "text": "Offerings guests want",
+     "title": "New offerings",
+     "text": "Identifying products and experiences your guests will pay for.",
      "image": "party-games"
     },
     {
-     "title": "Add-ons",
-     "text": "More value per guest",
+     "title": "Add-ons & packages",
+     "text": "Creating additional services and packages that increase guest spending.",
      "image": "sunset-picnic"
     },
     {
      "title": "Partnerships",
-     "text": "Reach new audiences",
+     "text": "Working with complementary businesses to reach new audiences and create new revenue opportunities.",
      "image": "workshop"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "Better use *of every opportunity.*",
    "items": [
     {
      "title": "Higher revenue",
-     "text": "From the same space and team."
+     "text": "More ways to earn from existing offerings and resources."
     },
     {
      "title": "Better margins",
-     "text": "Less leakage, more profit."
+     "text": "Improved pricing and more profitable offerings."
     },
     {
-     "title": "Fuller calendar",
-     "text": "Quiet periods, put to work."
+     "title": "Better utilisation",
+     "text": "Making use of available spaces, capacity and quieter periods."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "What's *included.*",
+   "note": "Choose the support you need, from a revenue review to a broader growth plan.",
    "items": [
-    "Revenue review",
+    "Revenue & performance review",
     "Pricing strategy",
-    "Product ideas",
+    "New product & experience ideas",
     "Add-ons & packages",
-    "Partnership plan",
-    "Channel mix",
-    "Space utilisation",
+    "Partnership opportunities",
+    "Booking channel review",
+    "Space & capacity utilisation",
     "Performance tracking"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From identifying opportunities *to putting them into action.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "Your business, current revenue and growth goals."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "Pricing, offerings, performance and untapped opportunities."
     },
     {
      "title": "Plan",
-     "text": "A clear, costed plan."
+     "text": "Practical recommendations and a revenue improvement plan."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Implement",
+     "text": "Work with your team to put the changes into practice."
     }
    ]
   },
@@ -904,13 +907,13 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
-    "Hotels & homestays",
-    "Restaurants & cafés",
+    "Hotels & resorts",
+    "Homestays & boutique properties",
+    "Property owners & investors",
     "Event venues",
-    "Travel companies",
-    "Property owners"
+    "Travel brands & experience businesses"
    ]
   },
   "related": [
@@ -920,99 +923,99 @@
   ],
   "icon": "trend",
   "tint": "butter",
-  "homeBlurb": "Pricing, new offerings and partnerships.",
-  "shortTitle": "Revenue Optimisation"
+  "homeBlurb": "Make more of what your business already has.",
+  "shortTitle": "Revenue"
  },
  {
   "slug": "branding-social-media",
   "number": "08",
   "title": "Branding & Social Media",
-  "cardBlurb": "A brand people remember.",
+  "cardBlurb": "Build a brand people recognise and remember.",
   "cardImage": "illustrated",
   "isCore": false,
-  "heroTitle": "Branding &\n*social media.*",
-  "heroLede": "An identity, voice and presence that reach the right people.",
+  "heroTitle": "Build a brand\n*people recognise and remember.*",
+  "heroLede": "We help hospitality and travel businesses define their identity, find their voice and build a consistent presence across digital platforms, from brand strategy and visual direction to website and social media content.",
   "heroCta": "Build my brand",
   "heroImage": "illustrated",
   "heroAlt": "",
   "create": {
    "eyebrow": "What we build",
-   "heading": "A brand *people remember.*",
+   "heading": "A brand *with a clear identity.*",
    "items": [
     {
-     "title": "Identity",
-     "text": "Name, look and feel",
+     "title": "Brand identity",
+     "text": "Defining your brand's positioning, look and feel.",
      "image": "illustrated"
     },
     {
-     "title": "Communication",
-     "text": "Your voice and story",
+     "title": "Brand communication",
+     "text": "Finding the right voice, message and story.",
      "image": "reading"
     },
     {
      "title": "Digital presence",
-     "text": "Website and listings",
+     "text": "Building a consistent presence across websites, listings and online platforms.",
      "image": "path"
     },
     {
-     "title": "Content",
-     "text": "Social media that connects",
+     "title": "Content & social media",
+     "text": "Creating content that connects with the right audience.",
      "image": "garden-dance"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "A brand *that stands out.*",
    "items": [
     {
      "title": "Clear identity",
-     "text": "People know what you stand for."
+     "text": "A brand people understand and recognise."
     },
     {
      "title": "Right audience",
-     "text": "Reaching the guests you want."
+     "text": "Communication that speaks to the guests you want to reach."
     },
     {
-     "title": "Steady presence",
-     "text": "Seen consistently, not sometimes."
+     "title": "Consistent presence",
+     "text": "A stronger, more active presence across platforms."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Everything, *covered.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "What's *included.*",
+   "note": "Choose the support you need, from brand strategy to ongoing content creation.",
    "items": [
-    "Brand strategy",
-    "Positioning",
-    "Visual identity",
-    "Brand voice",
-    "Website direction",
-    "Social media plan",
-    "Content creation",
-    "Launch campaign"
+    "Brand strategy & positioning",
+    "Visual identity direction",
+    "Brand voice & messaging",
+    "Website content & direction",
+    "Social media strategy",
+    "Content planning & creation",
+    "Digital listing optimisation",
+    "Brand launch campaigns"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From defining your brand *to bringing it to life.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals and where you are."
+     "title": "Understand",
+     "text": "Your business, audience, goals and current brand presence."
     },
     {
      "title": "Assess",
-     "text": "We study what is there."
+     "text": "Your positioning, communication and digital platforms."
     },
     {
-     "title": "Plan",
-     "text": "A clear, costed plan."
+     "title": "Develop",
+     "text": "A clear brand direction and communication plan."
     },
     {
-     "title": "Deliver",
-     "text": "Hands-on, with your team."
+     "title": "Implement",
+     "text": "Work with your team to build and strengthen your brand presence."
     }
    ]
   },
@@ -1036,13 +1039,13 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality.*",
+   "heading": "Who we *work with.*",
    "items": [
-    "New businesses",
-    "Rebrands",
-    "Hotels & homestays",
+    "Aspiring entrepreneurs & founders",
+    "Homestays & boutique properties",
     "Restaurants & cafés",
-    "Experience brands"
+    "Travel brands & experience businesses",
+    "Retreats & wellness spaces"
    ]
   },
   "related": [
@@ -1052,99 +1055,99 @@
   ],
   "icon": "star",
   "tint": "peach",
-  "homeBlurb": "An identity and voice that reach the right guests.",
-  "shortTitle": "Branding & Social Media"
+  "homeBlurb": "Build a brand people recognise and remember.",
+  "shortTitle": "Branding & Social"
  },
  {
   "slug": "experiential-marketing-events",
   "number": "09",
   "title": "Experiential Marketing & Event Curation",
-  "cardBlurb": "Experiences that build recall.",
+  "cardBlurb": "Experiences that bring brands closer to people.",
   "cardImage": "party-games",
   "isCore": true,
-  "heroTitle": "Experiential marketing\n*& event curation.*",
-  "heroLede": "Experiences, events and campaigns that bring brands closer to the people they serve.",
+  "heroTitle": "Experiences that bring\n*brands closer to people.*",
+  "heroLede": "We conceptualise and create experiences, events and campaigns that help brands connect with their audiences in more meaningful ways. From the first idea to on-ground execution, we bring together the right people, places and partners to make it happen.",
   "heroCta": "Plan an experience",
   "heroImage": "garden-dance",
   "heroAlt": "Guests dancing on a lawn at an outdoor event",
   "create": {
    "eyebrow": "What we create",
-   "heading": "Four ways to *be remembered.*",
+   "heading": "Four ways *to bring people together.*",
    "items": [
     {
      "title": "Experiences",
-     "text": "Workshops, trails, tastings, retreats",
+     "text": "Workshops, trails, tastings, retreats and cultural experiences.",
      "image": "party-games"
     },
     {
      "title": "Events",
-     "text": "Launches, gatherings, celebrations",
+     "text": "Brand launches, gatherings, celebrations and special occasions.",
      "image": "sunset-picnic"
     },
     {
      "title": "Brand collaborations",
-     "text": "Partners who share your audience",
+     "text": "Partnerships that bring complementary brands, people and audiences together.",
      "image": "workshop"
     },
     {
-     "title": "Campaigns",
-     "text": "Ideas that travel online and off",
+     "title": "Experiential campaigns",
+     "text": "Creative ideas that engage audiences through both online and offline experiences.",
      "image": "illustrated"
     }
    ]
   },
   "outcomes": {
    "eyebrow": "What you get",
-   "heading": "Built for *results.*",
+   "heading": "More than *just an event.*",
    "items": [
     {
-     "title": "Stronger recall",
-     "text": "People remember how you made them feel."
+     "title": "Stronger brand recall",
+     "text": "Experiences people remember and associate with your brand."
     },
     {
      "title": "Deeper engagement",
-     "text": "Guests take part, not just look on."
+     "text": "Opportunities for audiences to participate and connect."
     },
     {
-     "title": "New business",
-     "text": "Bookings, partners and doors that open."
+     "title": "New opportunities",
+     "text": "Greater visibility, partnerships and potential business."
     }
    ]
   },
   "included": {
    "eyebrow": "What's included",
-   "heading": "Idea to *last guest out.*",
-   "note": "Take the full package, or just the parts you need.",
+   "heading": "From the first idea *to the final detail.*",
+   "note": "Choose the support you need, from concept development to complete event execution.",
    "items": [
-    "Concept & theme",
-    "Audience & guest journey",
-    "Venue & partners",
-    "Design & styling",
-    "Vendors & logistics",
-    "Promotion & content",
+    "Concept & theme development",
+    "Audience & guest journey planning",
+    "Venue & partner sourcing",
+    "Experience design & styling",
+    "Vendor & logistics coordination",
+    "Promotion & content planning",
     "On-ground execution",
-    "Review & learnings"
+    "Post-event review"
    ]
   },
   "steps": {
-   "eyebrow": "How it works",
-   "heading": "Four steps, *no surprises.*",
+   "eyebrow": "How we work",
+   "heading": "From an idea *to an experience brought to life.*",
    "items": [
     {
-     "title": "Brief",
-     "text": "Your goals, audience and budget."
+     "title": "Understand",
+     "text": "Your brand, audience, objectives and budget."
     },
     {
-     "title": "Concept",
-     "text": "An idea, a plan and a clear cost."
+     "title": "Conceptualise",
+     "text": "Develop the idea, experience format and execution plan."
     },
     {
      "title": "Produce",
-     "text": "Partners, vendors and every detail."
+     "text": "Coordinate venues, partners, vendors and event details."
     },
     {
-     "title": "Deliver & review",
-     "text": "On the day, then what we learned."
+     "title": "Execute & review",
+     "text": "Bring the experience to life and review its outcomes."
     }
    ]
   },
@@ -1168,14 +1171,13 @@
   },
   "audience": {
    "eyebrow": "Who it's for",
-   "heading": "Made for *hospitality brands.*",
+   "heading": "Who we *work with.*",
    "items": [
     "Hotels & resorts",
-    "Homestays & villas",
     "Restaurants & cafés",
-    "Travel companies & DMCs",
-    "Event venues",
-    "Experience-led brands"
+    "Retreats & wellness spaces",
+    "Travel brands & experience businesses",
+    "Event venues"
    ]
   },
   "related": [
@@ -1185,7 +1187,7 @@
   ],
   "icon": "star",
   "tint": "peach",
-  "homeBlurb": "Events, brand collaborations and campaigns people remember.",
+  "homeBlurb": "Experiences that bring brands closer to people.",
   "shortTitle": "Experiential Marketing"
  }
 ]
