@@ -70,10 +70,8 @@ export const placeholderTestimonials: Testimonial[] = [
 ]
 
 export const placeholderTeam: TeamMember[] = [
-  { name: '[Name]', role: 'Founder', photo: null, placeholder: true },
-  { name: '[Name]', role: '[Role]', photo: null, placeholder: true },
-  { name: '[Name]', role: '[Role]', photo: null, placeholder: true },
-  { name: '[Name]', role: '[Role]', photo: null, placeholder: true },
+  { name: 'Yashmitha', role: 'Founder', photo: null },
+  { name: 'Abhishek', role: 'Co-founder', photo: null },
 ]
 
 export const placeholderProperties: ManagedProperty[] = [
