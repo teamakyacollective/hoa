@@ -1733,7 +1733,8 @@ a:hover .ph img,.ph:hover img{transform:scale(1.04)}
 :where(:not(.pg-home):not(.pg-about):not(.pg-wwd)) .sh-lede{display:flex;flex-direction:column;align-items:flex-start;gap:16px;max-width:38ch}
 :where(:not(.pg-home):not(.pg-about):not(.pg-wwd)) .sh-lede p{margin:0}
 :where(:not(.pg-home):not(.pg-about):not(.pg-wwd)) .sh-core{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--peach);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.02em}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fade.pre{opacity:1;transform:none}}
+/* Reduce Motion: keep the page alive but calmer (slower strips, no slow zoom or floating) rather than frozen */
+@media (prefers-reduced-motion:reduce){.marq-row{animation-duration:90s}.ltrack{animation-duration:80s}.chip{animation:none}.hv-slide img{transition:none;transform:scale(1.02)}.fade{transition-duration:.5s}.fade.pre{transform:translateY(10px)}}
 
 /* ---------- production additions ---------- */
 :root{--sans:var(--font-manrope),"Helvetica Neue",Arial,sans-serif;--serif:var(--font-cormorant),"Cormorant",Georgia,serif}
@@ -2038,3 +2039,37 @@ button[disabled]{opacity:.6;cursor:progress}
 /* comfortable tap targets */
 .hv-tab{min-height:44px}
 @container site (max-width:720px){.fx-col li a{display:inline-block;padding-block:6px}}
+
+/* menu button: a round hamburger icon instead of the word, and a matching cross to close */
+.menu-btn{width:48px;min-height:48px;padding:0;justify-content:center}
+.burger{position:relative;display:block;width:20px;height:14px}
+.burger i{position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .35s var(--ease),opacity .2s}
+.burger i:nth-child(1){top:0}
+.burger i:nth-child(2){top:6px}
+.burger i:nth-child(3){top:12px}
+.burger.x i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.x i:nth-child(2){opacity:0}
+.burger.x i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* phones: the hero fills exactly the visible screen (browser bars included), so the slide tabs sit on the first screen */
+@container site (max-width:720px){
+  .hv{height:100svh;min-height:540px;max-height:none}
+  .hv h1{font-size:min(13.5cqi,7.4svh)}
+  .hv-main{gap:min(16px,2.2svh)}
+  .hv-sub{font-size:min(14.5px,2.5svh)}
+  .hv-in{padding-bottom:max(18px,env(safe-area-inset-bottom,0px))}
+}
+
+/* phones: client logos as one compact, still band (5 across) so they don't take a whole screen,
+   and only the services strip above them moves */
+@container site (max-width:720px){
+  .logos .lgrid{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:6px;row-gap:4px}
+  .logos .lgrid .lt{height:58px;--lb:38px}
+  .logos .lgrid .lt img{max-width:92%}
+  .logos-head p{font-size:14px}
+}
+
+/* Experiences audience cards: text sits in flow at the bottom so long titles grow the card instead of spilling over the top */
+.pg-exp .au2-c{display:flex;flex-direction:column;justify-content:flex-end}
+.pg-exp .au2-t{position:relative;padding-top:clamp(90px,12cqi,140px)}
+@container site (max-width:720px){.pg-exp .au2-t b{font-size:clamp(27px,7.6cqi,32px);max-width:none}}
