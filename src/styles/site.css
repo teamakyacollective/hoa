@@ -1989,3 +1989,52 @@ button[disabled]{opacity:.6;cursor:progress}
 .site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(.chip,.star,.pill,.cr-n,.btn,.wk-tag,.tag) *,
 .site :is(.b-core,.way,.w-card,.ten-ph,.xg-c,.cr,.pk-ph,.au2-c,.nxp,.ft,.cta-card,.mega .side,.hv) :is(.chip,.star,.pill,.cr-n,.btn,.wk-tag,.tag){text-shadow:none}
 .site .b-core p,.site .cr-t small,.site .xg-t small{opacity:1;color:rgba(255,255,255,.94)}
+
+/* ---- Alignment and phone layout fixes ---- */
+/* page headlines: a long italic accent wraps instead of running over the lede or off the screen */
+.a2-top h1 em{white-space:normal}
+
+/* stage cards: every photo the same height, so the stage titles line up */
+.phase .ph-img{flex:none;min-height:0;height:clamp(170px,15cqi,220px)}
+.phase .ph-body{flex:1}
+.ph-body li{white-space:normal;line-height:1.3}
+@container site (max-width:720px){.phase .ph-img{height:auto;aspect-ratio:16/10}}
+
+/* a single project or article fills the row as one wide feature, not half an empty grid */
+.w-grid:has(>.w-card:only-child){grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto}
+.w-grid>.w-card:only-child{grid-row:auto;grid-column:auto;height:auto;aspect-ratio:21/9}
+.journal:has(>.j-card:only-child){grid-template-columns:1fr;grid-template-rows:none}
+.j-card.big:only-child{grid-row:auto;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;column-gap:clamp(24px,3.4cqi,56px);row-gap:0;padding:10px}
+.j-card.big:only-child .j-img{grid-row:1/-1}
+.j-card.big:only-child .j-meta{grid-column:2;grid-row:2;padding-inline:0}
+.j-card.big:only-child h3{grid-column:2;grid-row:3;padding-inline:0;margin-top:14px;padding-right:72px}
+@container site (max-width:720px){
+  .w-grid>.w-card:only-child{aspect-ratio:4/3}
+  .j-card.big:only-child{grid-template-columns:1fr;grid-template-rows:none;padding:10px 10px 24px}
+  .j-card.big:only-child .j-img{grid-row:auto}
+  .j-card.big:only-child :is(.j-meta,h3){grid-column:auto;grid-row:auto;padding-inline:12px}
+}
+
+/* homepage services on phones: a clean list, like the What we do page, instead of a cramped two-column grid */
+@container site (max-width:720px){
+  .bento{grid-template-columns:1fr;gap:8px}
+  .bento .b-ph{display:none}
+  .bento>.b{grid-column:1/-1;grid-row:auto}
+  .b-svc{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;min-height:0;padding:14px 48px 14px 14px;border-radius:20px}
+  .b-svc .ic{grid-row:1/3;width:44px;height:44px}
+  .b-svc h3{margin-top:0;align-self:end;font-size:16.5px}
+  .b-svc p{grid-column:2;align-self:start;font-size:13.5px}
+  .b-svc .num{top:50%;right:16px;transform:translateY(-50%)}
+}
+
+/* step and engagement cards on phones: one per row so the text has room */
+@container site (max-width:720px){
+  .wy,.flow,.eg{grid-template-columns:1fr}
+  .wy-c h3{min-height:0;padding-top:12px;margin-top:4px}
+  .wy-c p,.flow p{font-size:14.5px}
+  .wy3 .wy-c h3{flex-basis:100%}
+}
+
+/* comfortable tap targets */
+.hv-tab{min-height:44px}
+@container site (max-width:720px){.fx-col li a{display:inline-block;padding-block:6px}}
