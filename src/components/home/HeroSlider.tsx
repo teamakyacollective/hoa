@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import type { Img } from '@/lib/img'
 import { Arrow } from '../Icon'
+import { plain } from '../Rich'
 
 type Props = { line1: string; line2: string; sub: string; ctaLabel: string; slides: { label: string; image: Img }[] }
 
@@ -46,10 +47,10 @@ export function HeroSlider({ line1, line2, sub, ctaLabel, slides }: Props) {
         <div className="hv-main">
           <h1>
             <span className="mk">
-              <span className="l1">{line1}</span>
+              <span className="l1">{plain(line1)}</span>
             </span>{' '}
             <span className="mk">
-              <em className="l2">{line2}</em>
+              <em className="l2">{plain(line2)}</em>
             </span>
           </h1>
           <div className="hv-row">

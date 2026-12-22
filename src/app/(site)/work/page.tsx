@@ -60,7 +60,8 @@ export default async function WorkPage() {
         </section>
       )}
 
-      {projects.length > 0 && (
+      {/* with a single project the featured card already shows it */}
+      {projects.length > 1 && (
         <section className="sec wrap" aria-label="All projects">
           <JHead eyebrow={p.all.eyebrow} heading={p.all.heading} />
           <Filter tabs={[{ value: 'all', label: p.all.allLabel }, ...projectCategories]} />
