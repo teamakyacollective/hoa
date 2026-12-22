@@ -69,15 +69,12 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
     document.documentElement.style.overflow = mobile ? 'hidden' : ''
   }, [mobile])
 
-  // header turns into a floating bar once you scroll (past the hero on the homepage)
+  // header turns into a floating bar as soon as you scroll, so it never sits see-through over the hero text
   useEffect(() => {
     let raf = 0
     const onScroll = () => {
       cancelAnimationFrame(raf)
-      raf = requestAnimationFrame(() => {
-        const hero = siteRef.current?.querySelector('.hv')
-        setFloat(hero ? hero.getBoundingClientRect().bottom < 90 : window.scrollY > 20)
-      })
+      raf = requestAnimationFrame(() => setFloat(window.scrollY > 40))
     }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
@@ -86,7 +83,6 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
 
   // gentle reveal of cards as they scroll into view
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const root = siteRef.current
     if (!root) return
     const vh = window.innerHeight
@@ -139,8 +135,12 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
                 Let&apos;s talk
               </Link>
             </nav>
-            <button type="button" className="menu-btn" aria-expanded={mobile} aria-controls="mmenu" onClick={() => setMobile(true)}>
-              Menu
+            <button type="button" className="menu-btn" aria-label="Open menu" aria-expanded={mobile} aria-controls="mmenu" onClick={() => setMobile(true)}>
+              <span className="burger" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+              </span>
             </button>
           </div>
         </div>
@@ -174,8 +174,12 @@ export function SiteShell({ children, footer, mark, services, menu }: Props) {
         <div className="wrap">
           <div className="mmenu-top">
             <span className="mark">{mark}</span>
-            <button type="button" className="menu-btn" style={{ display: 'inline-flex', alignItems: 'center' }} onClick={() => setMobile(false)}>
-              Close
+            <button type="button" className="menu-btn" aria-label="Close menu" style={{ display: 'inline-flex', alignItems: 'center' }} onClick={() => setMobile(false)}>
+              <span className="burger x" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+              </span>
             </button>
           </div>
           <nav aria-label="Mobile">

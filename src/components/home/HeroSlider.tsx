@@ -26,7 +26,7 @@ export function HeroSlider({ line1, line2, sub, ctaLabel, slides }: Props) {
   }
 
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || slides.length < 2) return
+    if (slides.length < 2) return
     const t = setTimeout(() => go(cur + 1), DURATION)
     return () => clearTimeout(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
