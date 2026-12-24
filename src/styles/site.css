@@ -2071,3 +2071,8 @@ button[disabled]{opacity:.6;cursor:progress}
 .pg-exp .au2-c{display:flex;flex-direction:column;justify-content:flex-end}
 .pg-exp .au2-t{position:relative;padding-top:clamp(90px,12cqi,140px)}
 @container site (max-width:720px){.pg-exp .au2-t b{font-size:clamp(27px,7.6cqi,32px);max-width:none}}
+
+/* Who we are: the last word and "together" share a line; the heading is a touch wider so the photo fits beside them, and on phones that last photo steps aside */
+.state h2{max-width:19ch}
+.state h2 .sw-end{white-space:nowrap}
+@container site (max-width:560px){.state h2 .sw-end>.inl{display:none}}
