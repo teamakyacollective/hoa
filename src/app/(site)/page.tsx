@@ -77,21 +77,26 @@ export default async function HomePage() {
         <Pill>{p.statement.eyebrow}</Pill>
         <h2 className="fade">
           {p.statement.lead}{' '}
-          {p.statement.words.map((w, i) => (
-            <span key={i}>
-              <span className="sw">
+          {p.statement.words.map((w, i) => {
+            const pic = (
               <span className="inl">
                 <Pic img={w.image} sizes="120px" decorative />
-              </span>{' '}
-              {w.text}
-              </span>{' '}
-            </span>
-          ))}
-          <em>{p.statement.end}</em>
+              </span>
+            )
+            // the last word and the closing word wrap as one, so the closing word never sits alone on a line
+            return i === p.statement.words.length - 1 ? (
+              <span key={i} className="sw-end">
+                {pic} {w.text} <em>{p.statement.end}</em>
+              </span>
+            ) : (
+              <span key={i}>
+                <span className="sw">
+                  {pic} {w.text}
+                </span>{' '}
+              </span>
+            )
+          })}
         </h2>
-        <p className="def">
-          <b>{p.statement.term}</b> {p.statement.definition}
-        </p>
       </section>
 
       <section className="sec wrap" aria-label={p.ways.eyebrow}>

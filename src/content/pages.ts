@@ -99,8 +99,6 @@ export const home = {
       { text: 'businesses', image: photo('garden-dance') },
     ],
     end: 'together',
-    term: 'Aikyaa',
-    definition: 'Sanskrit for unity, reflecting our approach: one collaborative partner from the first idea to everyday operations.',
   },
   ways: {
     eyebrow: 'Two ways we help',
