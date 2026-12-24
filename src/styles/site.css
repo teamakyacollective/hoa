@@ -1844,7 +1844,7 @@ button[disabled]{opacity:.6;cursor:progress}
 
 /* ---------- Text breathing room (fixes overlapping/clipped serif headings) ---------- */
 /* Cormorant is drawn ~17% larger by font-size-adjust, so line boxes need to be taller than the raw size suggests. */
-.site h1,.site h2{line-height:1.12!important;padding-bottom:.06em}
+.site h1,.site h2{line-height:1.15!important;padding-bottom:.06em}
 .site h3{line-height:1.18!important}
 .site h1 em,.site h2 em{padding-right:.04em}
 .site blockquote{line-height:1.32!important}
@@ -2076,3 +2076,37 @@ button[disabled]{opacity:.6;cursor:progress}
 .state h2{max-width:19ch}
 .state h2 .sw-end{white-space:nowrap}
 @container site (max-width:560px){.state h2 .sw-end>.inl{display:none}}
+
+/* Phone services list: headings only, so every card is the same calm height */
+@container site (max-width:720px){
+  .b-svc{min-height:76px}
+  .b-svc p{display:none}
+  .b-svc .ic{grid-row:auto}
+  .b-svc h3{align-self:center}
+}
+
+/* ---- Business polish: line rhythm, list spacing, even buttons ---- */
+/* headings get enough line height that letters dipping below a line never touch the next one */
+.site.site h3{line-height:1.18}
+.site.site :is(.au2-t b,.nxp-t b,.fp-tx>b){line-height:1.12}
+/* divided lists: room above and below every row */
+.site.site :is(.ticks2 li,.yu-c li,.ph-body li,.ten-list li,.rec-list li){padding-block:14px;line-height:1.45}
+.site.site :is(.sp-tx li a,.cti-list a,.cti-list .cti-row){padding-block:12px}
+.site .st-p+.st-p{margin-top:16px}
+@container site (max-width:720px){
+  /* closing buttons: one even column, label left and arrow right */
+  .routes{flex-direction:column;align-items:stretch;width:100%;max-width:360px;margin-inline:auto}
+  .routes a{justify-content:space-between;text-align:left}
+  /* the long services list is already in the menu and on What we do */
+  .fx-svc{display:none}
+}
+.site .st-p+.st-p{border-top:0;padding-top:0}
+@container site (max-width:720px){
+  /* service "four things" cards: one per row on phones so the line under each title has room */
+  .cr4{grid-template-columns:1fr}
+  .cr4 .cr{aspect-ratio:16/10}
+  .cr4 .cr-t b{font-size:26px}
+  .cr4 .cr-t small{font-size:13.5px}
+}
+@container site (max-width:720px){.site h1,.site h2{line-height:1.2!important}}
+.site .hv h1{line-height:1.12!important}

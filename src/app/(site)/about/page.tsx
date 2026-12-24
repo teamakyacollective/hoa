@@ -3,9 +3,7 @@ import { LogoTile } from '@/components/cards'
 import { Pic } from '@/components/Pic'
 import { rich } from '@/components/Rich'
 import { CtaCard, JHead, n2, PageHero, Pill, tint } from '@/components/ui'
-import { placeholderStats } from '@/content/collections'
 import { getLogos, getPage, getSettings, getTeam, getTestimonials } from '@/lib/content'
-import { showPlaceholders } from '@/lib/env'
 import { breadcrumbLd, JsonLd, pageMeta } from '@/lib/seo'
 
 export async function generateMetadata() {
@@ -13,9 +11,20 @@ export async function generateMetadata() {
   return pageMeta({ settings, title: p.seo.title, description: p.seo.description, path: '/about', image: p.hero.image })
 }
 
+/** Splits long body copy into readable paragraphs: on line breaks, or at the sentence nearest the middle. */
+function paras(text: string) {
+  const byLine = text.split(/\n+/).map((t) => t.trim()).filter(Boolean)
+  if (byLine.length > 1 || text.length < 320) return byLine
+  const ends = [...text.matchAll(/[.!?]\s+(?=[A-Z])/g)].map((m) => (m.index ?? 0) + m[0].length)
+  if (!ends.length) return [text]
+  const cut = ends.reduce((a, b) => (Math.abs(b - text.length / 2) < Math.abs(a - text.length / 2) ? b : a))
+  return [text.slice(0, cut).trim(), text.slice(cut).trim()]
+}
+
 export default async function AboutPage() {
   const [settings, p, team, logos, quotes] = await Promise.all([getSettings(), getPage('about'), getTeam(), getLogos(), getTestimonials()])
-  const stats = p.stats.length ? p.stats.map((s) => ({ ...s, ph: false })) : showPlaceholders ? placeholderStats.map((s) => ({ ...s, ph: true })) : []
+  // figures show only once real numbers are in; bracketed placeholders like [12+] stay hidden
+  const stats = p.stats.filter((s) => s.value && !/^\[.*\]$/.test(s.value.trim()))
   const two = quotes.slice(0, 2)
 
   return (
@@ -58,7 +67,11 @@ export default async function AboutPage() {
             <Pill>{p.story.eyebrow}</Pill>
             <h2>{rich(p.story.heading)}</h2>
             <p className="st-lede">{p.story.lede}</p>
-            <p className="st-p">{p.story.text}</p>
+            {paras(p.story.text).map((t) => (
+              <p key={t} className="st-p">
+                {t}
+              </p>
+            ))}
           </div>
           <div className="st-ph fade">
             <Pic img={p.story.image} />
