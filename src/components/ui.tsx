@@ -38,7 +38,7 @@ export function CtaCard({ settings }: { settings: Settings }) {
         <div className="routes">
           {cta.routes.map((r) => (
             <Link key={r.route + r.label} href={`/contact?route=${r.route}#ct-form`}>
-              {r.label} →
+              {r.label} <span aria-hidden="true">→</span>
             </Link>
           ))}
         </div>
