@@ -89,9 +89,6 @@ export default async function HomePage() {
           ))}
           <em>{p.statement.end}</em>
         </h2>
-        <p className="def">
-          <b>{p.statement.term}</b> {p.statement.definition}
-        </p>
       </section>
 
       <section className="sec wrap" aria-label={p.ways.eyebrow}>
